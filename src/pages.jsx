@@ -86,7 +86,7 @@ function HeroSlider() {
   };
   return (
     <section className="hslider" aria-roledescription="carrousel" aria-label={t('Nos marques à la une')} onTouchStart={onStart} onTouchEnd={onEnd}>
-      <h1 className="sr-only">Rzm Beauty Makeup : {t('cosmétiques originaux, livrés chez vous')}</h1>
+      <h1 className="sr-only">Razmine : {t('cosmétiques originaux, livrés chez vous')}</h1>
       <div className="hslider__track" style={{ transform: `translateX(${-i * 100}%)` }}>
         {SLIDES.map((s, k) => (
           <div key={s.slug} className="hslider__slide" role="group" aria-roledescription="diapositive" aria-label={`${k + 1} / ${n} : ${s.name}`} aria-hidden={k !== i} inert={k !== i}>
@@ -113,7 +113,7 @@ function HeroSlider() {
 
 /* Accueil */
 export function Home() {
-  useTitle(null, 'Rzm Beauty : soins coréens et dermocosmétique originaux. Paiement à la livraison dans les 69 wilayas.');
+  useTitle(null, 'Razmine : soins coréens et dermocosmétique originaux. Paiement à la livraison dans les 69 wilayas.');
   return (
     <>
       <section className="brands" aria-label={t('Nos marques')}>
@@ -166,7 +166,7 @@ export function Home() {
         <div className="faq__side">
           <h2 id="t-faq" className="h2">{t('Vos questions')}</h2>
           <p>{t('Une autre question ? Nous répondons vite sur WhatsApp, avec un conseil adapté à votre peau.')}</p>
-          <a className="wa-link" href={waLink(t('Bonjour Rzm Beauty, j’aimerais un conseil pour ma peau.'))} target="_blank" rel="noreferrer">
+          <a className="wa-link" href={waLink(t('Bonjour Razmine, j’aimerais un conseil pour ma peau.'))} target="_blank" rel="noreferrer">
             <Icon name="whatsapp" size={22} />{t('Demander un conseil')}
           </a>
         </div>
@@ -190,7 +190,7 @@ export function Shop() {
   const withQ = (c, m) => { const q = new URLSearchParams(); if (c) q.set('cat', c); if (m) q.set('marque', m); const x = q.toString(); return '/boutique' + (x ? '?' + x : ''); };
   const brandsHere = useMemo(() => { const m = new Map(); PRODUCTS.forEach((p) => { if (cat && !inCategory(p, cat.slug)) return; const k = brandSlug(p.brand); if (k) m.set(k, p.brand); }); return [...m].sort((a, b) => a[1].localeCompare(b[1], 'fr', { sensitivity: 'base' })); }, [cat]);
   const subs = cat ? (cat.children || (cat.parents.length ? cat.parents[cat.parents.length - 1].children : null)) : CATEGORIES;
-  useTitle(label || 'Boutique', label ? `${label} : produits 100 % originaux chez Rzm Beauty, au meilleur prix. Paiement à la livraison dans les 69 wilayas d’Algérie.` : 'Tous les produits Rzm Beauty : soins coréens, dermocosmétique, maquillage.');
+  useTitle(label || 'Boutique', label ? `${label} : produits 100 % originaux chez Razmine, au meilleur prix. Paiement à la livraison dans les 69 wilayas d’Algérie.` : 'Tous les produits Razmine : soins coréens, dermocosmétique, maquillage.');
   const list = useMemo(() => {
     const l = PRODUCTS.filter((p) => (cat ? inCategory(p, cat.slug) : true) && (brand ? brandSlug(p.brand) === brand.slug : true) && (soin === 'tous' || (p.concerns || []).includes(soin)));
     if (sort === 'asc') return [...l].sort((a, b) => a.price - b.price);
@@ -664,7 +664,7 @@ export function Thanks() {
     );
   }
   const msg = [
-    `Bonjour Rzm Beauty, voici ma commande ${order.number} :`,
+    `Bonjour Razmine, voici ma commande ${order.number} :`,
     ...order.items.map((i) => `- ${i.qty} × ${i.brand} ${i.name} (${fmt(i.price * i.qty)})`),
     `Livraison ${DELIVERY_MODES[order.delivery.mode].label.toLowerCase()} : ${order.shippingFee ? fmt(order.shippingFee) : 'offerte'}`,
     `Total : ${fmt(order.total)}`,
@@ -702,7 +702,7 @@ export function Thanks() {
 
 /* Contact */
 export function Contact() {
-  useTitle('Contact', 'Contactez Rzm Beauty sur WhatsApp, Instagram ou par téléphone.');
+  useTitle('Contact', 'Contactez Razmine sur WhatsApp, Instagram ou par téléphone.');
   const [f, setF] = useState({ name: '', subject: 'Conseil sur un soin', message: '' });
   const SUBJECTS = ['Conseil sur un soin', 'Suivi de ma commande', 'Livraison', 'Autre demande'];
   const [tried, setTried] = useState(false);
@@ -714,9 +714,9 @@ export function Contact() {
     window.open(waLink(`Bonjour, je suis ${f.name.trim()}.\nSujet : ${f.subject}\n\n${f.message.trim()}`), '_blank', 'noopener');
   };
   const channels = [
-    ['whatsapp', 'WhatsApp', t('Réponse rapide, conseil personnalisé'), waLink(t('Bonjour Rzm Beauty !')), SHOP.phone],
+    ['whatsapp', 'WhatsApp', t('Réponse rapide, conseil personnalisé'), waLink(t('Bonjour Razmine !')), SHOP.phone],
     ['instagram', 'Instagram', t('Nouveautés et avant/après'), SHOP.instagramUrl, `@${SHOP.instagram}`],
-    ['facebook', 'Facebook', t('Actualités et nouveautés'), SHOP.facebookUrl, 'Rzm Shopping'],
+    ['facebook', 'Facebook', t('Actualités et nouveautés'), SHOP.facebookUrl, 'Razmine'],
     ['phone', t('Téléphone'), t(SHOP.hours), `tel:${SHOP.phone.replace(/\s/g, '')}`, SHOP.phone],
     ['mail', t('E-mail'), t('Pour les demandes professionnelles'), `mailto:${SHOP.email}`, SHOP.email]
   ];
@@ -769,7 +769,7 @@ export function Contact() {
 
 /* Livraison */
 export function Delivery() {
-  useTitle('Livraison et tarifs', 'Tarifs de livraison Rzm Beauty pour les 69 wilayas, paiement à la livraison.');
+  useTitle('Livraison et tarifs', 'Tarifs de livraison Razmine pour les 69 wilayas, paiement à la livraison.');
   const [q, setQ] = useState('');
   const n = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   const list = WILAYAS.filter((w) => !q || n(w.name).includes(n(q)) || w.ar.includes(q.trim()) || pad(w.code).startsWith(q.trim()));
@@ -843,7 +843,7 @@ export function NotFound() {
 
 /* Marques */
 export function Brands() {
-  useTitle('Marques', 'Toutes les marques Rzm Beauty, de A à Z.');
+  useTitle('Marques', 'Toutes les marques Razmine, de A à Z.');
   const [q, setQ] = useState('');
   const n = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const list = BRAND_LIST.filter((b) => !q || n(b.name).includes(n(q.trim())));

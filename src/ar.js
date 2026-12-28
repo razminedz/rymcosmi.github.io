@@ -18,7 +18,7 @@ export default {
   'Marques': 'الماركات',
   'Marque': 'الماركة',
   'Tous les produits': 'كل المنتجات',
-  'Bonjour Rzm Beauty, j’ai une question sur un soin.': 'مرحبا Rzm Beauty، عندي سؤال حول منتج عناية.',
+  'Bonjour Razmine, j’ai une question sur un soin.': 'مرحبا Razmine، عندي سؤال حول منتج عناية.',
   'Appeler': 'اتصلي بنا',
   'Quantité': 'الكمية',
   'Retirer un': 'إنقاص واحد',
@@ -105,15 +105,15 @@ export default {
   'Découvrir le SKIN1004 Teca Soothing Toner': 'اكتشفي تونر SKIN1004 Teca Soothing Toner',
   'Vos questions': 'أسئلتكم',
   'Une autre question ? Nous répondons vite sur WhatsApp, avec un conseil adapté à votre peau.': 'عندك سؤال آخر؟ نرد بسرعة على واتساب، مع نصيحة تناسب بشرتك.',
-  'Bonjour Rzm Beauty, j’aimerais un conseil pour ma peau.': 'مرحبا Rzm Beauty، أريد نصيحة لبشرتي.',
-  'Rzm Beauty : soins coréens et dermocosmétique originaux. Paiement à la livraison dans les 69 wilayas.': 'Rzm Beauty: عناية كورية ومنتجات جلدية أصلية. الدفع عند الاستلام في 69 ولاية.',
+  'Bonjour Razmine, j’aimerais un conseil pour ma peau.': 'مرحبا Razmine، أريد نصيحة لبشرتي.',
+  'Razmine : soins coréens et dermocosmétique originaux. Paiement à la livraison dans les 69 wilayas.': 'Razmine: عناية كورية ومنتجات جلدية أصلية. الدفع عند الاستلام في 69 ولاية.',
 
   /* Boutique */
   'Soins': 'عناية',
   'Tous nos produits': 'كل منتجاتنا',
   'Soins, dermocosmétique et maquillage originaux. Paiement à la livraison partout en Algérie.': 'عناية، منتجات جلدية ومكياج أصلية. الدفع عند الاستلام في كل أنحاء الجزائر.',
   'Tous les produits {b} originaux, paiement à la livraison partout en Algérie.': 'كل منتجات {b} الأصلية، الدفع عند الاستلام في كل أنحاء الجزائر.',
-  'Tous les produits Rzm Beauty : soins coréens, dermocosmétique, maquillage.': 'كل منتجات Rzm Beauty: عناية كورية، منتجات جلدية، مكياج.',
+  'Tous les produits Razmine : soins coréens, dermocosmétique, maquillage.': 'كل منتجات Razmine: عناية كورية، منتجات جلدية، مكياج.',
   'Catégories': 'الأقسام',
   'Tout': 'الكل',
   'Toutes les marques': 'كل الماركات',
@@ -130,7 +130,7 @@ export default {
   'Voir tous les produits': 'عرض كل المنتجات',
 
   /* Marques */
-  'Toutes les marques Rzm Beauty, de A à Z.': 'كل ماركات Rzm Beauty، من A إلى Z.',
+  'Toutes les marques Razmine, de A à Z.': 'كل ماركات Razmine، من A إلى Z.',
   '{n} marques originales. Choisissez une marque pour voir tous ses produits.': '{n} ماركة أصلية. اختاري ماركة لرؤية كل منتجاتها.',
   'Rechercher une marque': 'ابحثي عن ماركة',
   'Aucune marque ne correspond.': 'لا توجد ماركة مطابقة.',
@@ -223,10 +223,10 @@ export default {
   'Envoyer aussi sur WhatsApp': 'أرسليه أيضا عبر واتساب',
 
   /* Contact */
-  'Contactez Rzm Beauty sur WhatsApp, Instagram ou par téléphone.': 'تواصلي مع Rzm Beauty عبر واتساب أو إنستغرام أو الهاتف.',
+  'Contactez Razmine sur WhatsApp, Instagram ou par téléphone.': 'تواصلي مع Razmine عبر واتساب أو إنستغرام أو الهاتف.',
   'Réponse rapide, conseil personnalisé': 'رد سريع ونصيحة مخصصة',
   'Nouveautés et avant/après': 'الجديد ونتائج قبل/بعد',
-  'Bonjour Rzm Beauty !': 'مرحبا Rzm Beauty!',
+  'Bonjour Razmine !': 'مرحبا Razmine!',
   'E-mail': 'البريد الإلكتروني',
   'Pour les demandes professionnelles': 'للطلبات المهنية',
   'Actualités et nouveautés': 'آخر الأخبار والجديد',
@@ -247,7 +247,7 @@ export default {
   'Alger, Algérie': 'الجزائر العاصمة، الجزائر',
 
   /* Livraison */
-  'Tarifs de livraison Rzm Beauty pour les 69 wilayas, paiement à la livraison.': 'أسعار توصيل Rzm Beauty إلى 69 ولاية، الدفع عند الاستلام.',
+  'Tarifs de livraison Razmine pour les 69 wilayas, paiement à la livraison.': 'أسعار توصيل Razmine إلى 69 ولاية، الدفع عند الاستلام.',
   'Nous livrons les 69 wilayas. Vous payez en espèces à la réception, au livreur ou au bureau de livraison.': 'نوصل إلى 69 ولاية. تدفعين نقدا عند الاستلام، لعامل التوصيل أو في مكتب التوصيل.',
   'Rechercher votre wilaya ou son numéro': 'ابحثي عن ولايتك أو رقمها',
   'Rechercher une wilaya': 'ابحثي عن ولاية',

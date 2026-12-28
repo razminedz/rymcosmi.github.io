@@ -9,8 +9,8 @@ export const img = (name) => `${BASE}img/${name}`;
 
 /* Coordonnées de la boutique */
 export const SHOP = {
-  name: 'Rzm Beauty',
-  fullName: 'Rzm Beauty Makeup',
+  name: 'Razmine',
+  fullName: 'Razmine',
   phone: '0770 66 35 05',
   phoneIntl: '213770663505',
   email: 'contact@rzmbeauty.dz',
