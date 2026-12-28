@@ -43,10 +43,10 @@ export function Logo({ gold = false, className = '' }) {
   return (
     <img
       className={'logo ' + className}
-      src={img(gold ? 'logo-gold.webp' : 'logo-bold.webp')}
+      src={img(gold ? 'razmine-blanc.svg' : 'razmine.svg')}
       alt={SHOP.fullName}
       width="720"
-      height="581"
+      height="720"
       decoding="async"
     />
   );
@@ -226,7 +226,7 @@ export function MenuDrawer({ open, onClose }) {
         <a href="#" className="menu__top" style={{ '--k': CATEGORIES.length + 2 }} onClick={(e) => { e.preventDefault(); nav('/boutique'); }}>{t('Tous les produits')}</a>
       </nav>
       <div className="menu__contact">
-        <a href={waLink(t('Bonjour Rzm Beauty, j’ai une question sur un soin.'))} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={20} />WhatsApp</a>
+        <a href={waLink(t('Bonjour Razmine, j’ai une question sur un soin.'))} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={20} />WhatsApp</a>
         <a href={SHOP.instagramUrl} target="_blank" rel="noreferrer"><Icon name="instagram" size={20} />Instagram</a>
         <a href={SHOP.facebookUrl} target="_blank" rel="noreferrer"><Icon name="facebook" size={20} />Facebook</a>
         <a href={`tel:${SHOP.phone.replace(/\s/g, '')}`}><Icon name="phone" size={20} />{t('Appeler')}</a>
@@ -534,7 +534,7 @@ export function CategoryCards() {
               ) : (
                 <>
                   <span className="catcard__stage" />
-                  {!trio.length && <img className="catcard__mark" src={img('logo-bold.webp')} alt="" width="720" height="581" loading="lazy" />}
+                  {!trio.length && <img className="catcard__mark" src={img('razmine.svg')} alt="" width="720" height="720" loading="lazy" />}
                   {trio.map((p, k) => <Img key={p.slug} className={`catcard__p catcard__p--${k}`} src={p.image} alt="" width="400" height="400" loading="lazy" decoding="async" />)}
                 </>
               )}
@@ -553,7 +553,7 @@ export function WhatsAppFloat() {
   useLang();
   if (parts[0] === 'commande') return null;
   return (
-    <a className="wa-float" href={waLink(t('Bonjour Rzm Beauty !'))} target="_blank" rel="noopener noreferrer" aria-label={t('Nous écrire sur WhatsApp')}>
+    <a className="wa-float" href={waLink(t('Bonjour Razmine !'))} target="_blank" rel="noopener noreferrer" aria-label={t('Nous écrire sur WhatsApp')}>
       <Icon name="whatsapp" size={30} />
     </a>
   );

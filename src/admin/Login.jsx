@@ -54,11 +54,11 @@ export default function Login() {
   return (
     <div className="alogin">
       <aside className="alogin__wall" aria-hidden="true">
-        <img src={`${import.meta.env.BASE_URL}img/logo-gold.webp`} alt="" width="720" height="580" />
+        <img src={`${import.meta.env.BASE_URL}img/razmine-blanc.svg`} alt="" width="720" height="720" />
         <p>Espace de gestion</p>
       </aside>
       <main className="alogin__panel">
-        <img className="alogin__logo" src={`${import.meta.env.BASE_URL}img/logo.webp`} alt="Rzm Beauty Makeup" width="720" height="581" />
+        <img className="alogin__logo" src={`${import.meta.env.BASE_URL}img/razmine.svg`} alt="Razmine" width="720" height="720" />
         {unconfigured ? (
           <div className="alogin__card">
             <h1 className="alogin__title">Panel non relié</h1>
@@ -83,7 +83,7 @@ export default function Login() {
             <p className="alogin__lead">
               {setup ? 'Premier lancement : ce compte aura tous les droits. Vous ajouterez ensuite vos employés depuis la page Équipe.'
                 : mode === 'reset' ? 'Saisissez l’e-mail du compte : vous recevrez un lien pour choisir un nouveau mot de passe.'
-                  : 'Accès réservé à l’équipe Rzm Beauty.'}
+                  : 'Accès réservé à l’équipe Razmine.'}
             </p>
             {setup && (
               <Field label="Votre nom">{(id) => <input id={id} className="ainput" value={name} onChange={(e) => setName(e.target.value)} autoComplete="name" required />}</Field>

@@ -30,9 +30,9 @@ function message(c) {
   const first = (c.name || '').split(' ')[0];
   const list = c.items.map((i) => `${i.brand ? `${i.brand} ` : ''}${i.name}`).join(', ');
   if (c.lang === 'ar') {
-    return `السلام عليكم ${first} 🌸\nمعك Rzm Beauty. لاحظنا أنك لم تكملي طلبك (${list}).\nهل تحتاجين مساعدة أو معلومة؟ يمكننا تأكيد الطلب معك هنا مباشرة. الدفع عند الاستلام.`;
+    return `السلام عليكم ${first} 🌸\nمعك Razmine. لاحظنا أنك لم تكملي طلبك (${list}).\nهل تحتاجين مساعدة أو معلومة؟ يمكننا تأكيد الطلب معك هنا مباشرة. الدفع عند الاستلام.`;
   }
-  return `Bonjour ${first} 🌸\nC’est Rzm Beauty. Vous n’avez pas terminé votre commande (${list}).\nSi vous avez une question, écrivez-nous ici. On peut aussi valider la commande avec vous, paiement à la livraison.`;
+  return `Bonjour ${first} 🌸\nC’est Razmine. Vous n’avez pas terminé votre commande (${list}).\nSi vous avez une question, écrivez-nous ici. On peut aussi valider la commande avec vous, paiement à la livraison.`;
 }
 
 export default function Carts() {

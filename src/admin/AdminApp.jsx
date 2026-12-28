@@ -35,8 +35,8 @@ function Rail({ page, onNavigate }) {
   const fresh = orders.filter((o) => o.status === 'nouvelle').length;
   return (
     <nav className="arail__nav" aria-label="Panel">
-      <a href="#/" className="arail__logo" onClick={onNavigate} aria-label="Rzm Beauty, tableau de bord">
-        <img src={`${BASE}img/logo-gold.webp`} alt="Rzm Beauty Makeup" width="720" height="580" />
+      <a href="#/" className="arail__logo" onClick={onNavigate} aria-label="Razmine, tableau de bord">
+        <img src={`${BASE}img/razmine-blanc.svg`} alt="Razmine" width="720" height="720" />
       </a>
       <ul className="arail__list">
         {NAV.filter((n) => !n.admin || isAdmin).map((n) => (
@@ -91,7 +91,7 @@ function Shell() {
           <Icon name="menu" size={22} />
         </button>
         <span className="atop__title">{current?.label || 'Panel'}</span>
-        <img className="atop__logo" src={`${BASE}img/logo.webp`} alt="" width="720" height="581" />
+        <img className="atop__logo" src={`${BASE}img/razmine.svg`} alt="" width="720" height="720" />
       </header>
       <main className="amain" id="contenu">
         <Page />

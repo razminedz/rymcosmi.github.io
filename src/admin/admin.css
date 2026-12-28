@@ -1,5 +1,5 @@
 /* Panel admin. Couleurs de la boutique : blanc, encre #111, rose #d93a6a.
-   Rail noir avec le logo doré.
+   Rail noir avec le logo blanc.
    Red Hat partout, Playfair pour les titres de page. */
 @font-face { font-family: "RZ Serif"; src: url("/fonts/playfair-bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 @font-face { font-family: "RZ Sans"; src: url("/fonts/redhat-regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }

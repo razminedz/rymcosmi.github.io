@@ -1167,7 +1167,7 @@ html.lang-swap .sheet__panel, html.lang-swap .sheet__scrim { transition: none !i
 .buy__pack li { display: flex; align-items: center; gap: 8px; font-size: 14.5px; color: var(--ink-2); }
 .buy__pack li svg { flex: none; color: var(--rose); }
 
-/* Logo : plus grand (version grasse logo-bold.webp) */
+/* Logo : plus grand (sceau razmine.svg) */
 .header__inner, .header.is-scrolled .header__inner { height: 92px; }
 .header__logo .logo, .header.is-scrolled .header__logo .logo { height: 80px; }
 @media (max-width: 1100px) {

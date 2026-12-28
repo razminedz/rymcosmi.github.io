@@ -1,6 +1,6 @@
 rules_version = '2';
 
-// Rzm Beauty : règles de sécurité Firestore (à coller dans la console Firebase > Firestore > Règles).
+// Razmine : règles de sécurité Firestore (à coller dans la console Firebase > Firestore > Règles).
 // Le site (public) lit le catalogue et passe des commandes ; seule l'équipe connectée modifie.
 service cloud.firestore {
   match /databases/{database}/documents {
