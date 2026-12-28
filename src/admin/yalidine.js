@@ -1,6 +1,7 @@
-/* Envoi des commandes à Yalidine : fichier d'importation au format officiel « model_v6.xlsx »
-   (yalidine.app › Colis › Importer des colis). L'API Yalidine refuse les appels depuis un navigateur,
-   d'où le fichier : mêmes 22 colonnes, dans le même ordre, avec les noms officiels des wilayas et communes. */
+/* Envoi des commandes à Yalidine, de deux façons :
+   - par l'API, à travers le relais (en bas du fichier), car elle refuse les appels d'un navigateur ;
+   - en secours, par le fichier « model_v6.xlsx » à importer sur yalidine.app (Colis › Importer des colis).
+   Les deux utilisent les noms de wilayas et de communes de Yalidine. */
 import Y from './yalidine.json';
 
 export const YALIDINE_IMPORT_URL = 'https://yalidine.app/app/colis/importer.php';
@@ -109,7 +110,7 @@ export function rowOf(order, { deskId = null, open = 'NON' } = {}) {
   ];
 }
 
-/* ---------------------------------------------------------------- fichier .xlsx (zip sans compression) */
+/* fichier .xlsx (zip sans compression) */
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
   // caractères interdits en XML
   .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '');
@@ -179,7 +180,7 @@ export function download(blob, name) {
   setTimeout(() => URL.revokeObjectURL(url), 4000);
 }
 
-/* ---------------------------------------------------------------- envoi automatique (API Yalidine via le relais) */
+/* envoi automatique (API Yalidine via le relais) */
 /* Relais Google Apps Script « Relais Yalidine - Rzm Beauty » : il garde les clés API Yalidine
    et n'accepte que les membres actifs de l'équipe connectés au panel. */
 export const RELAY_URL = 'https://script.google.com/macros/s/AKfycbwdR3QbGmwjkr4I0iAqXFDMLyxOI-E2Rwt1DEL2AUiuloYQwdUphSo2_0HInrFxnElR/exec';

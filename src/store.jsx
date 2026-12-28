@@ -3,7 +3,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, u
 import { BASE, findProduct, useCatalog } from './data.js';
 import { addToCart } from './pixel.js';
 
-/* ================= Routeur ================= */
+/* Routeur */
 const root = BASE.replace(/\/$/, '');
 const listeners = new Set();
 const currentPath = () => {
@@ -94,7 +94,7 @@ export function Link({ to, children, onClick, ...rest }) {
   );
 }
 
-/* ================= Panier ================= */
+/* Panier */
 const CART_KEY = 'rzm_cart_v1';
 const ORDERS_KEY = 'rzm_orders_v1';
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
@@ -149,7 +149,7 @@ export function StoreProvider({ children }) {
 
 export const useStore = () => useContext(StoreCtx);
 
-/* ================= Commandes (enregistrées sur l'appareil en attendant l'administration) ================= */
+/* Copie des commandes sur l'appareil, pour la page de remerciement (les vraies sont dans Firebase) */
 export function saveOrder(order) {
   const all = read(ORDERS_KEY, []);
   all.unshift(order);

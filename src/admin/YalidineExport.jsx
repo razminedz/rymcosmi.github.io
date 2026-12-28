@@ -9,8 +9,8 @@ const OPEN_KEY = 'rzm_yal_open';
 const readOpen = () => { try { return localStorage.getItem(OPEN_KEY) === 'OUI' ? 'OUI' : 'NON'; } catch { return 'NON'; } };
 
 /**
- * Panneau « Envoyer à Yalidine » : choisit les commandes confirmées, vérifie chaque colis,
- * puis télécharge le fichier d'importation Yalidine et note l'envoi sur chaque commande.
+ * Panneau « Envoyer à Yalidine » : on choisit les commandes confirmées, chaque colis est vérifié,
+ * puis créé chez Yalidine (ou mis dans le fichier d'import) et l'envoi est noté sur la commande.
  */
 export default function YalidineExport({ orders, onlyId, onClose }) {
   const { me } = useSession();
@@ -166,7 +166,7 @@ export default function YalidineExport({ orders, onlyId, onClose }) {
                 );
               })}
             </ul>
-            <p className="afield__hint">Montant encaissé : prix des produits + frais de livraison Yalidine (gardez sur le site les mêmes tarifs que Yalidine : la cliente paie alors exactement le total affiché). Commandes à livraison offerte : envoyées en « livraison gratuite », Yalidine prend ses frais sur votre solde, qui doit les couvrir, sinon Yalidine refuse le fichier.</p>
+            <p className="afield__hint">Le livreur encaisse le prix des produits plus les frais de Yalidine. Pour que la cliente paie le total affiché, gardez sur le site les mêmes tarifs que Yalidine. Quand la livraison est offerte, Yalidine prend ses frais sur votre solde et refuse l’envoi si le solde ne suffit pas.</p>
           </>
         )}
       </div>

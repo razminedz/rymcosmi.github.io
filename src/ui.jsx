@@ -6,7 +6,7 @@ import COVERS from './catcovers.json';
 import { ltr, setLang, t, useLang } from './i18n.js';
 import { go, Link, useRoute, useStore } from './store.jsx';
 
-/* ================= Bouton en verre (repris de NStore) ================= */
+/* Bouton en verre */
 export function useIsPhone() {
   const q = '(max-width: 640px)';
   const [phone, setPhone] = useState(() => window.matchMedia(q).matches);
@@ -33,12 +33,12 @@ export function GlassButton({ to, onClick, type = 'button', variant = 'light', s
   return <button type={type} className={cls} onClick={onClick} disabled={disabled} aria-label={label}>{inner}</button>;
 }
 
-/* ================= Apparition au défilement ================= */
+/* Apparition au défilement */
 export function Reveal({ children, delay = 0, as: Tag = 'div', className = '', ...rest }) {
   return <Tag className={`reveal ${className}`} style={{ '--d': `${delay}ms` }} {...rest}>{children}</Tag>;
 }
 
-/* ================= Logo ================= */
+/* Logo */
 export function Logo({ gold = false, className = '' }) {
   return (
     <img
@@ -52,7 +52,7 @@ export function Logo({ gold = false, className = '' }) {
   );
 }
 
-/* ================= Bande d'annonce ================= */
+/* Bande d'annonce */
 const NOTES = [
   ['truck', 'Livraison offerte : Alger dès 15 000 DA · ailleurs dès 20 000 DA'],
   ['cash', 'Paiement à la livraison'],
@@ -79,7 +79,7 @@ export function AnnounceBar() {
   );
 }
 
-/* ================= Choix de la langue ================= */
+/* Choix de la langue */
 export function LangSwitch({ className = '', onPick }) {
   const lang = useLang();
   // depuis le menu : on le ferme d'abord, puis la page change de langue en fondu une fois qu'il a disparu
@@ -97,7 +97,7 @@ export function LangSwitch({ className = '', onPick }) {
   );
 }
 
-/* ================= En-tête ================= */
+/* En-tête */
 const NAV = [
   ['/boutique?cat=makeup', 'Make-up'],
   ['/boutique?cat=soins-visage', 'Soin visage'],
@@ -155,7 +155,7 @@ export function Header({ onMenu, onSearch }) {
   );
 }
 
-/* ================= Panneaux latéraux (menu, panier) ================= */
+/* Panneaux latéraux (menu, panier) */
 function useLockScroll(open) {
   useEffect(() => {
     if (!open) return undefined;
@@ -273,7 +273,7 @@ export function EmptyCart({ onClose }) {
     <div className="empty">
       <span className="empty__icon"><Icon name="bag" size={30} /></span>
       <h3>{t('Votre panier est vide')}</h3>
-      <p>{t('Soins coréens, dermocosmétique et maquillage originaux vous attendent.')}</p>
+      <p>{t('Parcourez nos soins coréens, notre dermocosmétique et notre maquillage, tous originaux.')}</p>
       <GlassButton to="/boutique" variant="rose" onClick={onClose}>{t('Voir la boutique')} <Icon name="arrow" size={18} /></GlassButton>
     </div>
   );
@@ -319,7 +319,7 @@ export function CartDrawer() {
   );
 }
 
-/* ================= Recherche ================= */
+/* Recherche */
 const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 let SEARCH = null;
 let searchV = -1;
@@ -366,7 +366,7 @@ export function SearchPanel({ open, onClose }) {
   );
 }
 
-/* ================= Bande des marques qui défile (vrais logos) ================= */
+/* Bande des marques qui défile (vrais logos) */
 export function BrandMarquee({ brands, reverse = false, label = 'Marques' }) {
   const row = (hidden) => (
     <ul className="marquee__row" aria-hidden={hidden || undefined}>
@@ -389,7 +389,7 @@ export function BrandMarquee({ brands, reverse = false, label = 'Marques' }) {
   );
 }
 
-/* ================= Carte produit (même construction que Cosmoplus) ================= */
+/* Carte produit */
 export function ProductCard({ p, eager = false }) {
   const { add, notify } = useStore();
   const out = allOut(p);
@@ -417,7 +417,7 @@ export function ProductCard({ p, eager = false }) {
   );
 }
 
-/* ================= Accordéon ================= */
+/* Accordéon */
 export function Accordion({ items, defaultOpen = 0 }) {
   const [open, setOpen] = useState(defaultOpen);
   return (
@@ -434,7 +434,7 @@ export function Accordion({ items, defaultOpen = 0 }) {
   );
 }
 
-/* ================= Message éphémère ================= */
+/* Message éphémère */
 export function Toast() {
   const { toast } = useStore();
   return (
@@ -444,7 +444,7 @@ export function Toast() {
   );
 }
 
-/* ================= Garanties ================= */
+/* Garanties */
 export const PROMISES = [
   ['truck', 'Livraison 69 wilayas', 'Dès 24 h à Alger, partout en Algérie'],
   ['cash', 'Paiement à la livraison', 'Vous payez en recevant le colis'],
@@ -462,7 +462,7 @@ export function Promises({ compact = false }) {
   );
 }
 
-/* ================= Pied de page ================= */
+/* Pied de page */
 export function Footer() {
   return (
     <footer className="footer">
@@ -505,7 +505,7 @@ export function Footer() {
   );
 }
 
-/* ================= Cartes catégories de l’accueil (photo) ================= */
+/* Cartes catégories de l’accueil (photo) */
 // Photo choisie dans le panel (c.img) ; sinon une mise en scène de 3 produits de la catégorie.
 // COVERS : pour chaque catégorie, 3 produits dont la photo est sur fond blanc (choisis à l’avance)
 function pickTrio(slug) {
@@ -547,7 +547,7 @@ export function CategoryCards() {
   );
 }
 
-/* ================= Bouton WhatsApp flottant ================= */
+/* Bouton WhatsApp flottant */
 export function WhatsAppFloat() {
   const { parts } = useRoute();
   useLang();

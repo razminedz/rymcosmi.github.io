@@ -64,7 +64,7 @@ export default function Dashboard() {
   return (
     <div className="apage">
       <PageHead title={`${hello}${staff?.name ? `, ${staff.name.split(' ')[0]}` : ''}`}
-        sub={loading ? 'Chargement…' : todo ? 'Voici ce qui attend aujourd’hui.' : 'Rien en attente : tout est à jour.'} />
+        sub={loading ? 'Chargement…' : todo ? 'Voici ce qui attend aujourd’hui.' : 'Rien en attente.'} />
 
       {!loading && !imported && isAdmin && <ImportCard />}
 

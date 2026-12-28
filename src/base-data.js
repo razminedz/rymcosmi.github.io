@@ -14,9 +14,9 @@ export const MINE = [
     categories: ['sv-serum', 'peau-acneique', 'sv-peau-sensible', 'besoin-anti-imperfections', 'besoin-pour-acne', 'besoin-peau-sensible'],
     concerns: ['rougeurs', 'imperfections', 'hydratation'],
     skin: 'Tous types de peau, en particulier les peaux sujettes aux rougeurs et aux imperfections.',
-    hook: '10 % d’acide azélaïque, la douceur de l’acide hyaluronique.',
+    hook: 'Acide azélaïque à 10 % et acide hyaluronique.',
     description:
-      'Un sérum léger qui associe 10 % d’acide azélaïque à trois formes d’acide hyaluronique. Il calme les rougeurs, affine l’aspect des pores et lisse le grain de peau, sans la dessécher. Sa texture fluide pénètre en quelques secondes et se superpose facilement au reste de la routine.',
+      'Un sérum léger avec 10 % d’acide azélaïque et trois formes d’acide hyaluronique. Il calme les rougeurs, affine l’aspect des pores et lisse la peau sans la dessécher. Très fluide, il pénètre en quelques secondes et s’utilise facilement avec le reste de la routine.',
     benefits: [
       'Atténue visiblement les rougeurs et les zones irritées',
       'Aide à réduire les imperfections et les marques qu’elles laissent',
@@ -51,27 +51,27 @@ export const MINE = [
     categories: ['sv-lotion', 'sv-peau-mature', 'sv-tout-type-peau', 'besoin-anti-rides', 'besoin-glow'],
     concerns: ['fermete', 'eclat', 'hydratation'],
     skin: 'Tous types de peau.',
-    hook: 'NAD+, peptides et niacinamide pour une peau qui se tient.',
+    hook: 'NAD+, peptides et niacinamide pour une peau plus ferme.',
     description:
-      'L’essence anti-âge numéro 9 de numbuzin. Sa texture soyeuse et filante enveloppe la peau d’un voile élastique, chargé de NAD+, d’un complexe de peptides, de niacinamide et d’adénosine. La peau paraît plus ferme, plus lisse et plus lumineuse jour après jour. Cosmétique fonctionnel anti-rides validé en Corée.',
+      'L’essence anti-âge numéro 9 de numbuzin, à la texture soyeuse et filante. Elle contient du NAD+, un complexe de peptides, du niacinamide et de l’adénosine. Au fil des jours, la peau paraît plus ferme, plus lisse et plus lumineuse. En Corée, elle est validée comme cosmétique fonctionnel anti-rides.',
     benefits: [
-      'Raffermit et redessine visiblement l’ovale du visage',
+      'Raffermit l’ovale du visage',
       'Atténue l’apparence des rides et ridules',
       'Ravive l’éclat d’un teint terne',
       'Hydrate et rend la peau plus souple',
-      'Texture filante unique, absorbée sans film collant'
+      'Texture filante, absorbée sans film collant'
     ],
     ingredients: [
-      ['NAD+', 'Coenzyme au cœur de l’énergie des cellules, associé au soin anti-âge.'],
+      ['NAD+', 'Coenzyme qui participe à l’énergie des cellules, utilisée en soin anti-âge.'],
       ['Complexe de peptides', 'Soutient la fermeté et l’élasticité de la peau.'],
-      ['Niacinamide et adénosine', 'Deux actifs reconnus contre les rides et le teint terne.'],
-      ['Glutathion et resvératrol', 'Antioxydants qui protègent l’éclat.']
+      ['Niacinamide et adénosine', 'Contre les rides et le teint terne.'],
+      ['Glutathion et resvératrol', 'Antioxydants, pour l’éclat du teint.']
     ],
     usage: [
       'Après la lotion, prélevez deux à trois gouttes d’essence.',
       'Étalez dans le sens de la peau, du centre du visage vers l’extérieur.',
       'Tapotez pour faire pénétrer. Matin et soir.',
-      'Scellez avec une crème pour prolonger l’effet.'
+      'Terminez par une crème pour prolonger l’effet.'
     ]
   },
   {
@@ -90,16 +90,16 @@ export const MINE = [
     skin: 'Tous types de peau, y compris les peaux sensibles et à imperfections.',
     hook: '3 actifs anti-imperfections, 4 nourrissants, 5 apaisants.',
     description:
-      'Le gel-crème culte de Dr.Althea, pensé pour les peaux marquées et sensibilisées. Sa formule 3-4-5 réunit trois actifs anti-imperfections, quatre actifs nourrissants et cinq actifs apaisants. Il hydrate intensément, calme et renforce la barrière cutanée, avec une texture légère qui ne graisse pas. Testé non comédogène, sans parfum ni colorant artificiel.',
+      'Un gel-crème de Dr.Althea pour les peaux marquées et sensibilisées. Sa formule 3-4-5 réunit trois actifs anti-imperfections, quatre nourrissants et cinq apaisants. Il hydrate, calme et renforce la barrière cutanée, et sa texture légère ne graisse pas. Testé non comédogène, sans parfum ni colorant artificiel.',
     benefits: [
-      'Hydrate intensément dès l’application',
+      'Hydrate dès l’application',
       'Apaise les rougeurs et les sensations d’inconfort',
       'Aide à réparer la peau après les imperfections',
       'Renforce la barrière cutanée grâce aux céramides',
       'Non comédogène, sans parfum ni colorant artificiel'
     ],
     ingredients: [
-      ['Resvératrol, acide tannique, niacinamide', 'Le trio anti-imperfections qui affine le grain de peau.'],
+      ['Resvératrol, acide tannique, niacinamide', 'Ciblent les imperfections et affinent le grain de peau.'],
       ['Céramide NP et bêta-glucane', 'Nourrissent et renforcent la barrière cutanée.'],
       ['Acide hyaluronique et PDRN de riz', 'Hydratent et soutiennent la régénération.'],
       ['Centella, thé vert, arbre à thé', 'Cinq extraits apaisants pour les peaux réactives.']

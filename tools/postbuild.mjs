@@ -68,7 +68,7 @@ const crumbs = (items) => ({
   itemListElement: items.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}/${path}` })),
 });
 
-// ---------- Produits (écrits à la main + catalogue) ----------
+// Produits (écrits à la main + catalogue)
 const products = [
   ...MINE.map((m) => ({ slug: m.slug, brand: m.brand, name: m.name, vol: m.volume, price: m.price, cats: m.categories || [], img: `${SITE}/img/${m.image}`, imgs: [`${SITE}/img/${m.image}`], short: m.short, file: null })),
   ...catalog.map((x) => ({ slug: x.s, brand: x.b, name: x.n, vol: x.vol, price: x.p, cats: x.c || [], img: `${SITE}/img/p/${x.f}-0.webp`, imgs: Array.from({ length: Math.min(x.k || 1, 4) }, (_, i) => `${SITE}/img/p/${x.f}-${i}.webp`), file: x.f })),
@@ -101,7 +101,7 @@ for (const p of products) {
   page(`produit/${p.slug}`, { title, desc, image: p.img, type: 'product', ld, body });
 }
 
-// ---------- Pages du site ----------
+// Pages du site
 const nav = `<nav><a href="/boutique">Boutique</a> · <a href="/marques">Marques</a> · <a href="/livraison">Livraison</a> · <a href="/contact">Contact</a></nav>`;
 const catLinks = tree.map((c) => `<li><a href="/boutique?cat=${c.slug}">${esc(c.label)}</a></li>`).join('');
 const wrap = (h1, p, extra = '') => `<main style="max-width:760px;margin:0 auto;padding:24px 16px;font-family:sans-serif">${nav}<h1>${esc(h1)}</h1><p>${esc(p)}</p>${extra}</main>`;
@@ -127,7 +127,7 @@ for (const [route, h1] of [['panier', 'Panier'], ['commande', 'Commande'], ['mer
 }
 writeFileSync('dist/404.html', html.replace('</head>', '    <meta name="robots" content="noindex" />\n  </head>'));
 
-// ---------- sitemap.xml ----------
+// sitemap.xml
 const brandSlugs = [...new Set([...brandsFile.map((b) => slugOf(b.name)), ...catalog.map((x) => slugOf(x.b))].filter(Boolean))]
   .filter((s) => catalog.some((x) => slugOf(x.b) === s) || MINE.some((m) => slugOf(m.brand) === s));
 const urls = [
@@ -148,7 +148,7 @@ ${urls.map((u) => `  <url><loc>${esc(u.loc)}</loc><lastmod>${TODAY}</lastmod><ch
 `;
 writeFileSync('dist/sitemap.xml', xml);
 
-// ---------- robots.txt ----------
+// robots.txt
 writeFileSync('dist/robots.txt', `User-agent: *
 Allow: /
 Disallow: /admin/

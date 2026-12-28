@@ -35,7 +35,7 @@ export const CONCERNS = {
 
 import { MINE, ZONES, W, W_AR } from './base-data.js';
 
-/* ---------- Catalogue complet (src/catalog.json, généré par l import) ---------- */
+/* Catalogue complet (src/catalog.json, généré par l'import) */
 import CATALOG from './catalog.json';
 const IMPORTED = CATALOG.map((x) => ({
   slug: x.s, file: x.f, brand: x.b, name: x.n, price: x.p, volume: x.vol, categories: x.c, variants: x.v || null, concerns: [], imported: true,
@@ -46,7 +46,7 @@ export const STATIC_PRODUCTS = PRODUCTS.slice();
 let BY_SLUG = new Map(PRODUCTS.map((p) => [p.slug, p]));
 /* Stock restant : null = stock non suivi (toujours disponible), 0 = épuisé */
 const leftOf = (p, v) => (v === undefined ? (p.stock ?? null) : (p.vstock?.[v] ?? null));
-// « slug~2 » désigne la 3e option (teinte, taille…) d un produit
+// « slug~2 » désigne la 3e option (teinte, taille…) d'un produit
 export const findProduct = (id) => {
   if (!id) return undefined;
   const [slug, v] = String(id).split('~');
@@ -66,7 +66,7 @@ export const ROUTINE = ['anua-azelaic-acid-10-hyaluron-serum-rougeurs', 'numbuzi
 const dzd = new Intl.NumberFormat('fr-DZ', { maximumFractionDigits: 0 });
 export const fmt = (n) => ltr(`${dzd.format(n).replace(/ | /g, ' ')} DA`);
 
-/* ===== Livraison par wilaya (tarifs indicatifs, à ajuster) =====
+/* Livraison par wilaya (tarifs indicatifs, à ajuster)
    bureau : retrait au bureau du transporteur ; domicile : livraison à l'adresse.
    null = mode indisponible dans cette wilaya. */
 export const WILAYAS = W.map(([code, name, zone]) => ({ code, name, ar: W_AR[code - 1], ...ZONES[zone] }));
@@ -85,7 +85,7 @@ import BRANDS from './brands.json';
 const cut = BRANDS.findIndex((b) => b.name === 'ADVANCED CLS');
 export let BRANDS_KBEAUTY = BRANDS.slice(0, cut);
 export const BRANDS_PHARMA = BRANDS.slice(cut);
-/* ---------- Marques : chaque marque a sa page (/boutique?marque=slug) ---------- */
+/* Marques : chaque marque a sa page (/boutique?marque=slug) */
 export const brandSlug = (name) => String(name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '');
 const BRAND_ALIAS = { advancedcls: 'advancedclinicals' };
 
@@ -94,12 +94,12 @@ export const FAQ = [
   ['Comment se passe le paiement ?', 'Vous payez en espèces à la réception de votre colis, au livreur ou au bureau de livraison. Aucune carte bancaire n’est demandée.'],
   ['En combien de temps vais-je recevoir ma commande ?', 'Comptez 24 à 48 h pour Alger et 2 à 5 jours pour les autres wilayas. Les 69 wilayas sont desservies.'],
   ['Quel soin choisir pour ma peau ?', 'Écrivez-nous sur WhatsApp ou Instagram avec une photo et vos préoccupations : nous vous conseillons gratuitement avant toute commande.'],
-  ['Et si mon colis arrive abîmé ?', 'Vérifiez votre colis devant le livreur. Si un produit est endommagé, contactez-nous le jour même sur WhatsApp avec une photo : nous trouvons une solution ensemble.']
+  ['Et si mon colis arrive abîmé ?', 'Vérifiez votre colis devant le livreur. Si un produit est endommagé, envoyez-nous une photo sur WhatsApp le jour même et nous trouverons une solution.']
 ];
 
-/* ---------- Catégories (menu + boutique), même arbre que le catalogue de référence ----------
+/* Catégories (menu + boutique), même arbre que le catalogue de référence
    Dans « categories » d'un produit, mettez seulement les catégories les plus précises
-   (ex. ['sv-serum', 'peau-acneique']) : les catégories parentes en profitent automatiquement. */
+   (ex. ['sv-serum', 'peau-acneique']) : les catégories parentes suivent. */
 import CATEGORY_TREE from './categories.json';
 export let CATEGORIES = CATEGORY_TREE;
 let flat = [];
@@ -131,11 +131,9 @@ export const findBrand = (slug) => brandMap.get(slug);
 /* Page marque d'un logo de la bande défilante (null si la marque n'a pas de produit) */
 export const logoBrand = (logoName) => { const k = brandSlug(logoName); const s = BRAND_ALIAS[k] || k; return brandMap.has(s) ? s : null; };
 
-/* =====================================================================
-   Catalogue en ligne (panel /admin → Firebase).
+/* Catalogue en ligne (panel /admin → Firebase).
    Le site démarre avec le catalogue intégré ci-dessus, puis applique la dernière version
-   enregistrée dans le panel (gardée aussi sur l'appareil pour la visite suivante).
-   ===================================================================== */
+   enregistrée dans le panel (gardée aussi sur l'appareil pour la visite suivante). */
 const MINE_BY_SLUG = new Map(MINE.map((p) => [p.slug, p]));
 const CLOUD_KEY = 'rzm_cloud_v1';
 let version = 0;

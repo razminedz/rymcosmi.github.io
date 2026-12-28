@@ -93,7 +93,7 @@ function EditorForm({ id, doc, catalog, onClose }) {
   const set = useCallback((patch) => { setF((v) => ({ ...v, ...(typeof patch === 'function' ? patch(v) : patch) })); setDirty(true); }, []);
   const setFormat = (patch) => set((v) => ({ format: { ...v.format, ...patch } }));
 
-  // ---------- Photos ----------
+  // Photos
   const addFiles = async (files) => {
     const list = [...files].slice(0, 12);
     for (const file of list) {
@@ -121,14 +121,14 @@ function EditorForm({ id, doc, catalog, onClose }) {
     set((v) => ({ images: v.images.filter((x) => x !== pid) }));
   };
 
-  // ---------- Catégories ----------
+  // Catégories
   const catOptions = flat.map((c) => ({ value: c.slug, label: c.label, sub: c.depth ? c.path.split(' › ').slice(0, -1).join(' › ') : 'Catégorie principale' }));
   const setMain = (slug) => set((v) => ({ categories: [slug, ...v.categories.slice(1).filter((x) => x !== slug)] }));
   const addCat = (slug) => set((v) => (v.categories.includes(slug) ? {} : { categories: [...v.categories, slug] }));
   const dropCat = (slug) => set((v) => ({ categories: v.categories.filter((x) => x !== slug) }));
   const catLabel = (slug) => flat.find((c) => c.slug === slug)?.path || slug;
 
-  // ---------- Options ----------
+  // Options
   const addVariant = () => set((v) => ({ variants: [...v.variants, { label: '', price: v.price || '', stock: '' }] }));
   const setVariant = (i, patch) => set((v) => ({ variants: v.variants.map((x, k) => (k === i ? { ...x, ...patch } : x)) }));
   const dropVariant = (i) => set((v) => ({ variants: v.variants.filter((_, k) => k !== i) }));
@@ -147,7 +147,7 @@ function EditorForm({ id, doc, catalog, onClose }) {
     setPackLine('');
   };
 
-  // ---------- Enregistrer ----------
+  // Enregistrer
   const hasVariants = f.variants.length > 0;
   const validate = () => {
     const e = {};

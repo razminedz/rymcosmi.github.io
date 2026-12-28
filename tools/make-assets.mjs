@@ -3,8 +3,8 @@ import sharp from 'sharp';
 const SRC = new URL('./src/', import.meta.url).pathname.replace(/^\/(\w:)/, '$1');
 const OUT = new URL('../public/img/', import.meta.url).pathname.replace(/^\/(\w:)/, '$1');
 
-// Logo : l'or est posé sur du noir pur. On transforme la luminosité en transparence
-// (color-to-alpha), puis on recadre au plus près du dessin.
+// Logo doré sur fond noir : la luminosité devient la transparence (color-to-alpha),
+// puis on recadre au plus près du dessin.
 async function logo() {
   const { data, info } = await sharp(SRC + 'logo.jpg').ensureAlpha().raw().toBuffer({ resolveWithObject: true });
   const make = (deep) => {

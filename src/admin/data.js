@@ -10,7 +10,7 @@ import { compressImage } from './image.js';
 const BASE = import.meta.env.BASE_URL;
 const PUB = () => doc(db, 'pub', 'catalog');
 
-// ---------- Lecture en direct ----------
+// Lecture en direct
 export function useCollection(path) {
   const [state, setState] = useState({ items: [], loading: true, error: null });
   useEffect(() => onSnapshot(collection(db, path),
@@ -35,7 +35,7 @@ export const slugify = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/
   .replace(/&/g, ' et ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
 export const brandSlug = (name) => String(name || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '');
 
-// ---------- Catalogue (un seul document lu : pub/catalog) ----------
+// Catalogue (un seul document lu : pub/catalog)
 /** Résumé publié pour le site : tout sauf les descriptions (lues sur la fiche produit). */
 export function summaryOf(p) {
   const variants = (p.variants || []).filter((v) => v.label);
@@ -88,7 +88,7 @@ export function stockOf(p) {
   return p.stock ?? null;
 }
 
-// ---------- Photos ----------
+// Photos
 /** Compresse et enregistre une photo ; renvoie l'identifiant « m:<id> » utilisé dans les produits. */
 export async function uploadPhoto(file, uid, opts) {
   const { data, w, h } = await compressImage(file, opts);
@@ -102,7 +102,7 @@ export async function deletePhotos(ids) {
   await Promise.all((ids || []).filter((id) => id?.startsWith('m:')).map((id) => deleteDoc(doc(db, 'media', id.slice(2))).catch(() => {})));
 }
 
-// ---------- Produits ----------
+// Produits
 export const getProduct = (id) => getDoc(doc(db, 'products', id)).then((s) => (s.exists() ? { id, ...s.data() } : null));
 
 export async function saveProduct(id, data, user, isNew) {
@@ -145,7 +145,7 @@ export const setStock = (id, idx, qty) => mutateProduct(id, (p) => {
 
 export const setActive = (id, active) => mutateProduct(id, (p) => ({ ...p, active }));
 
-// ---------- Commandes ----------
+// Commandes
 export const STATUSES = [
   { id: 'nouvelle', label: 'Nouvelle', hint: 'À appeler pour confirmer' },
   { id: 'confirmée', label: 'Confirmée', hint: 'Cliente jointe, à préparer' },
@@ -204,7 +204,6 @@ export async function setOrderStatus(orderId, status, user) {
   });
 }
 
-/** Note sur chaque commande qu’elle est partie dans un fichier d’importation Yalidine. */
 /** Note sur chaque commande son envoi à Yalidine (suivi yal-… si créé par l’API, sinon fichier d’import). */
 export async function markYalidine(list, user) {
   const batch = writeBatch(db);
@@ -222,7 +221,7 @@ export const deleteCart = (id) => deleteDoc(doc(db, 'carts', id));
 export const setOrderNote = (orderId, adminNote) => updateDoc(doc(db, 'orders', orderId), { adminNote, updatedAt: serverTimestamp() });
 export const deleteOrder = (orderId) => deleteDoc(doc(db, 'orders', orderId));
 
-// ---------- Réglages : catégories, marques, livraison ----------
+// Réglages : catégories, marques, livraison
 export const saveCategories = (tree) => setDoc(doc(db, 'settings', 'categories'), { tree, updatedAt: serverTimestamp() });
 export const saveBrands = (list) => setDoc(doc(db, 'settings', 'brands'), { list, updatedAt: serverTimestamp() });
 export const saveShipping = (rates) => setDoc(doc(db, 'settings', 'shipping'), { rates, updatedAt: serverTimestamp() });
@@ -239,7 +238,7 @@ export function flattenTree(tree) {
   return out;
 }
 
-// ---------- Données de départ (premier lancement) ----------
+// Données de départ (premier lancement)
 const ARABIC = /[؀-ۿ]/;
 
 export async function defaultSettings() {

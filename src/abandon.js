@@ -1,6 +1,6 @@
 /* Paniers abandonnés : dès que la cliente a saisi un numéro valide dans le formulaire de commande,
    son panier est déposé dans Firebase (collection « carts », lisible seulement par l'équipe).
-   S'il commande, le panier est marqué « commandé ». L'équipe les voit dans le panel : Paniers abandonnés. */
+   Si elle commande, le panier est marqué « commandé ». L'équipe les voit dans le panel : Paniers abandonnés. */
 const KEY = 'rzm_checkout_id';
 const NEW = 'rzm_checkout_new';
 

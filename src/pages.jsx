@@ -57,7 +57,7 @@ function BrandHero({ brand, cat }) {
   );
 }
 
-/* ================================================================ Hero : diaporama des marques
+/* Hero : diaporama des marques
    Toutes les photos font 1672 × 941. x / y : centre du bouton, en % de la photo (sous le nom de la marque). */
 const SLIDES = [
   { slug: 'larocheposay', name: 'La Roche-Posay', x: 50, y: 75 },
@@ -86,7 +86,7 @@ function HeroSlider() {
   };
   return (
     <section className="hslider" aria-roledescription="carrousel" aria-label={t('Nos marques à la une')} onTouchStart={onStart} onTouchEnd={onEnd}>
-      <h1 className="sr-only">Rzm Beauty Makeup : {t('la beauté originale, livrée chez vous')}</h1>
+      <h1 className="sr-only">Rzm Beauty Makeup : {t('cosmétiques originaux, livrés chez vous')}</h1>
       <div className="hslider__track" style={{ transform: `translateX(${-i * 100}%)` }}>
         {SLIDES.map((s, k) => (
           <div key={s.slug} className="hslider__slide" role="group" aria-roledescription="diapositive" aria-label={`${k + 1} / ${n} : ${s.name}`} aria-hidden={k !== i} inert={k !== i}>
@@ -111,7 +111,7 @@ function HeroSlider() {
   );
 }
 
-/* ================================================================ Accueil */
+/* Accueil */
 export function Home() {
   useTitle(null, 'Rzm Beauty : soins coréens et dermocosmétique originaux. Paiement à la livraison dans les 69 wilayas.');
   return (
@@ -176,7 +176,7 @@ export function Home() {
   );
 }
 
-/* ================================================================ Boutique */
+/* Boutique */
 export function Shop() {
   const { query } = useRoute();
   const soin = query.get('soin') || 'tous';
@@ -247,14 +247,14 @@ export function Shop() {
           )}
         </>
       ) : (
-        <div className="empty"><h3>{t('Bientôt disponible')}</h3><p>{t('Les produits de cette catégorie arrivent très vite.')}</p><Link to="/boutique" className="more-link">{t('Voir tous les produits')} <Icon name="arrow" size={18} /></Link></div>
+        <div className="empty"><h3>{t('Bientôt disponible')}</h3><p>{t('Il n’y a pas encore de produits dans cette catégorie.')}</p><Link to="/boutique" className="more-link">{t('Voir tous les produits')} <Icon name="arrow" size={18} /></Link></div>
       )}
       <section className="section promises-band"><Promises /></section>
     </div>
   );
 }
 
-/* ================================================================ Fiche produit */
+/* Fiche produit */
 function useDescription(p) {
   const [d, setD] = useState(null);
   const lang = useLang();
@@ -420,7 +420,7 @@ export function ProductPage({ slug }) {
   );
 }
 
-/* ================================================================ Panier */
+/* Panier */
 export function CartPage() {
   useTitle('Panier');
   const { lines, subtotal, count } = useStore();
@@ -446,7 +446,7 @@ export function CartPage() {
   );
 }
 
-/* ================================================================ Commande */
+/* Commande */
 const PHONE_RE = /^0[5-7]\d{8}$/;
 const cleanPhone = (v) => v.replace(/[\s.-]/g, '').replace(/^\+?213/, '0');
 
@@ -649,7 +649,7 @@ export function Checkout() {
   );
 }
 
-/* ================================================================ Merci */
+/* Merci */
 export function Thanks() {
   useTitle('Commande confirmée');
   const { query } = useRoute();
@@ -700,7 +700,7 @@ export function Thanks() {
   );
 }
 
-/* ================================================================ Contact */
+/* Contact */
 export function Contact() {
   useTitle('Contact', 'Contactez Rzm Beauty sur WhatsApp, Instagram ou par téléphone.');
   const [f, setF] = useState({ name: '', subject: 'Conseil sur un soin', message: '' });
@@ -724,7 +724,7 @@ export function Contact() {
     <div className="page contact">
       <nav className="crumbs" aria-label={t('Fil d’Ariane')}><Link to="/">{t('Accueil')}</Link><Icon name="chevron" size={14} /><span>{t('Contact')}</span></nav>
       <header className="page__head">
-        <h1 className="h1">{t('Parlons de votre peau')}</h1>
+        <h1 className="h1">{t('Contactez-nous')}</h1>
         <p>{t('Une question sur un soin, une commande ou une routine ? Écrivez-nous, nous répondons du samedi au jeudi.')}</p>
       </header>
       <div className="contact__grid">
@@ -767,7 +767,7 @@ export function Contact() {
   );
 }
 
-/* ================================================================ Livraison */
+/* Livraison */
 export function Delivery() {
   useTitle('Livraison et tarifs', 'Tarifs de livraison Rzm Beauty pour les 69 wilayas, paiement à la livraison.');
   const [q, setQ] = useState('');
@@ -806,7 +806,7 @@ export function Delivery() {
   );
 }
 
-/* ================================================================ Conditions */
+/* Conditions */
 export function Terms() {
   useTitle('Conditions de vente');
   return (
@@ -829,19 +829,19 @@ export function Terms() {
   );
 }
 
-/* ================================================================ 404 */
+/* 404 */
 export function NotFound() {
   useTitle('Page introuvable');
   return (
     <div className="page thanks">
       <h1 className="h1">{t('Cette page n’existe pas')}</h1>
-      <p className="thanks__lead">{t('Le lien est peut-être ancien. Nos produits, eux, sont toujours là.')}</p>
+      <p className="thanks__lead">{t('Le lien est peut-être ancien. Tous nos produits sont dans la boutique.')}</p>
       <GlassButton to="/boutique" variant="rose">{t('Voir la boutique')} <Icon name="arrow" size={18} /></GlassButton>
     </div>
   );
 }
 
-/* ================================================================ Marques */
+/* Marques */
 export function Brands() {
   useTitle('Marques', 'Toutes les marques Rzm Beauty, de A à Z.');
   const [q, setQ] = useState('');

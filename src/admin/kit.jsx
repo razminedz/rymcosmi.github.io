@@ -135,7 +135,7 @@ export function Sheet({ open, onClose, title, sub, children, footer, wide, locke
   );
 }
 
-// ---------- Notifications ----------
+// Notifications
 const ToastCtx = createContext(() => {});
 export const useToast = () => useContext(ToastCtx);
 export function ToastProvider({ children }) {

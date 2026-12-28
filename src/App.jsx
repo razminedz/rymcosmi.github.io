@@ -4,7 +4,6 @@ import { go, useRoute, useStore } from './store.jsx';
 import { AnnounceBar, CartDrawer, Footer, GlassButton, Header, MenuDrawer, SearchPanel, Toast, WhatsAppFloat } from './ui.jsx';
 import { Brands, CartPage, Checkout, Contact, Delivery, Home, NotFound, ProductPage, Shop, Terms, Thanks } from './pages.jsx';
 import { t, useLang } from './i18n.js';
-import { pageView } from './pixel.js';
 
 function Page() {
   const { parts } = useRoute();
@@ -22,8 +21,8 @@ function Page() {
   return <NotFound />;
 }
 
-/* Filet de sécurité : si une page plante, on affiche un message au lieu d’un écran blanc,
-   et on recharge une fois automatiquement (souvent une ancienne version gardée en cache). */
+/* Si une page plante, on recharge une fois (c’est souvent une vieille version en cache),
+   puis on affiche un message à la place de l’écran blanc. */
 class Safe extends Component {
   constructor(props) { super(props); this.state = { failed: false }; }
   static getDerivedStateFromError() { return { failed: true }; }
@@ -93,9 +92,6 @@ export default function App() {
   useEffect(() => { startCloud(); }, []);
   useLang(); // toute l'interface se met à jour quand la langue change
   useEffect(() => { setMenu(false); setSearch(false); }, [path]);
-  const { query } = useRoute();
-  const qs = query.toString();
-  useEffect(() => { pageView(); }, [path, qs]); // Meta Pixel : le pixel compte lui-même les changements de page
   const openSearch = useRef(() => setSearch(true)).current;
   const closeSearch = useRef(() => setSearch(false)).current;
   // la barre en verre reste au-dessus du voile de la recherche (effet visible, onglets cliquables)

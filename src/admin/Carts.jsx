@@ -5,8 +5,8 @@ import { Icon } from './icons.jsx';
 import { SkeletonRows } from './Dashboard.jsx';
 import { useSession } from './session.jsx';
 
-/* Paniers abandonnés : clientes qui ont saisi leur numéro dans le formulaire de commande
-   sans valider. Déposés par le site dans Firebase (collection « carts »), lisibles par l’équipe seulement. */
+/* Paniers abandonnés : la cliente a saisi son numéro au moment de commander, puis n’a pas validé.
+   Le site les dépose dans Firebase (collection « carts ») ; seule l’équipe peut les lire. */
 const TABS = [
   { id: 'nouveau', label: 'À relancer' },
   { id: 'contacte', label: 'Contactées' },
@@ -32,7 +32,7 @@ function message(c) {
   if (c.lang === 'ar') {
     return `السلام عليكم ${first} 🌸\nمعك Rzm Beauty. لاحظنا أنك لم تكملي طلبك (${list}).\nهل تحتاجين مساعدة أو معلومة؟ يمكننا تأكيد الطلب معك هنا مباشرة. الدفع عند الاستلام.`;
   }
-  return `Bonjour ${first} 🌸\nC’est Rzm Beauty. Vous n’avez pas terminé votre commande (${list}).\nAvez-vous une question ? On peut la confirmer ensemble ici, paiement à la livraison.`;
+  return `Bonjour ${first} 🌸\nC’est Rzm Beauty. Vous n’avez pas terminé votre commande (${list}).\nSi vous avez une question, écrivez-nous ici. On peut aussi valider la commande avec vous, paiement à la livraison.`;
 }
 
 export default function Carts() {
@@ -141,7 +141,7 @@ export default function Carts() {
           })}
         </ul>
       )}
-      <p className="afield__hint">Un panier apparaît dès que la cliente saisit un numéro valide dans le formulaire de commande. S’il commande ensuite, il passe tout seul dans « Commandés ». La liste se met à jour en direct.</p>
+      <p className="afield__hint">Un panier apparaît dès que la cliente saisit un numéro valide dans le formulaire de commande. Si elle commande ensuite, il passe dans « Commandés ». La liste se met à jour en direct.</p>
     </div>
   );
 }

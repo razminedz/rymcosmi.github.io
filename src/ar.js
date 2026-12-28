@@ -1,7 +1,7 @@
 /* Traductions arabes. Clé : le texte français exact du site ; valeur : sa traduction.
    Les noms des produits et des marques restent en français (ils ne sont pas ici). */
 export default {
-  /* ---------- Interface ---------- */
+  /* Interface */
   'Langue': 'اللغة',
   'Ouvrir le menu': 'فتح القائمة',
   'Navigation principale': 'التنقل الرئيسي',
@@ -26,7 +26,7 @@ export default {
   'Quantité de {b}': 'كمية {b}',
   'Retirer {b} du panier': 'حذف {b} من السلة',
   'Votre panier est vide': 'سلتك فارغة',
-  'Soins coréens, dermocosmétique et maquillage originaux vous attendent.': 'منتجات العناية الكورية والجلدية والمكياج الأصلية في انتظارك.',
+  'Parcourez nos soins coréens, notre dermocosmétique et notre maquillage, tous originaux.': 'تصفحي منتجات العناية الكورية والجلدية والمكياج، كلها أصلية.',
   'Voir la boutique': 'تصفحي المتجر',
   'Panier': 'السلة',
   'Mon panier': 'سلتي',
@@ -63,7 +63,7 @@ export default {
   'Fil d’Ariane': 'مسار التنقل',
   'Cosmétiques originaux en Algérie': 'مستحضرات تجميل أصلية في الجزائر',
 
-  /* ---------- Bandeau, garanties ---------- */
+  /* Bandeau, garanties */
   'Livraison offerte : Alger dès 15 000 DA · ailleurs dès 20 000 DA': 'توصيل مجاني: العاصمة ابتداءً من 15 000 دج · باقي الولايات ابتداءً من 20 000 دج',
   'Offerte': 'مجاني',
   'Un petit souci d’affichage': 'مشكلة بسيطة في العرض',
@@ -85,12 +85,11 @@ export default {
   'Cheveux': 'الشعر',
   'Parfums': 'العطور',
 
-  /* ---------- Accueil ---------- */
-  'la beauté originale, livrée chez vous': 'الجمال الأصلي، يصلك إلى باب بيتك',
+  /* Accueil */
+  'cosmétiques originaux, livrés chez vous': 'مستحضرات تجميل أصلية، تصلك إلى باب بيتك',
   'La beauté': 'الجمال',
   'originale': 'الأصلي',
   ', livrée chez vous.': '، يصلك إلى باب بيتك.',
-  'Soins coréens, dermocosmétique et maquillage, sélectionnés pour leur efficacité. Paiement à la livraison dans les 69 wilayas.': 'عناية كورية، منتجات جلدية ومكياج، مختارة بعناية لفعاليتها. الدفع عند الاستلام في 69 ولاية.',
   'Demander un conseil': 'اطلبي نصيحة',
   'Produits originaux': 'منتجات أصلية',
   'Nos marques': 'ماركاتنا',
@@ -109,7 +108,7 @@ export default {
   'Bonjour Rzm Beauty, j’aimerais un conseil pour ma peau.': 'مرحبا Rzm Beauty، أريد نصيحة لبشرتي.',
   'Rzm Beauty : soins coréens et dermocosmétique originaux. Paiement à la livraison dans les 69 wilayas.': 'Rzm Beauty: عناية كورية ومنتجات جلدية أصلية. الدفع عند الاستلام في 69 ولاية.',
 
-  /* ---------- Boutique ---------- */
+  /* Boutique */
   'Soins': 'عناية',
   'Tous nos produits': 'كل منتجاتنا',
   'Soins, dermocosmétique et maquillage originaux. Paiement à la livraison partout en Algérie.': 'عناية، منتجات جلدية ومكياج أصلية. الدفع عند الاستلام في كل أنحاء الجزائر.',
@@ -127,16 +126,16 @@ export default {
   '{a} sur {b} produits': '{a} من أصل {b} منتج',
   'Voir plus de produits': 'عرض المزيد من المنتجات',
   'Bientôt disponible': 'قريبا',
-  'Les produits de cette catégorie arrivent très vite.': 'منتجات هذا القسم ستصل قريبا جدا.',
+  'Il n’y a pas encore de produits dans cette catégorie.': 'لا توجد منتجات في هذا القسم بعد.',
   'Voir tous les produits': 'عرض كل المنتجات',
 
-  /* ---------- Marques ---------- */
+  /* Marques */
   'Toutes les marques Rzm Beauty, de A à Z.': 'كل ماركات Rzm Beauty، من A إلى Z.',
   '{n} marques originales. Choisissez une marque pour voir tous ses produits.': '{n} ماركة أصلية. اختاري ماركة لرؤية كل منتجاتها.',
   'Rechercher une marque': 'ابحثي عن ماركة',
   'Aucune marque ne correspond.': 'لا توجد ماركة مطابقة.',
 
-  /* ---------- Fiche produit ---------- */
+  /* Fiche produit */
   'Produit introuvable': 'المنتج غير موجود',
   '{q} × {b} ajoutés au panier': 'تمت إضافة {q} × {b} إلى السلة',
   '{q} × {b} ajouté au panier': 'تمت إضافة {q} × {b} إلى السلة',
@@ -155,7 +154,7 @@ export default {
   'Utilisation': 'طريقة الاستعمال',
   'Type de peau': 'نوع البشرة',
 
-  /* ---------- Panier ---------- */
+  /* Panier */
   'Votre panier': 'سلتك',
   'Récapitulatif': 'الملخص',
   '{n} articles': '{n} منتجات',
@@ -165,7 +164,7 @@ export default {
   'Passer la commande': 'إتمام الطلب',
   'Continuer mes achats': 'مواصلة التسوق',
 
-  /* ---------- Commande ---------- */
+  /* Commande */
   'Commande': 'الطلب',
   'Commande confirmée': 'تم تأكيد الطلب',
   'Finaliser la commande': 'إتمام الطلب',
@@ -213,7 +212,7 @@ export default {
   '4 à 7 jours': 'من 4 إلى 7 أيام',
   '5 à 8 jours': 'من 5 إلى 8 أيام',
 
-  /* ---------- Merci ---------- */
+  /* Merci */
   'Commande introuvable': 'الطلب غير موجود',
   'Cette commande n’existe pas sur cet appareil.': 'هذا الطلب غير موجود على هذا الجهاز.',
   'Retour à la boutique': 'العودة إلى المتجر',
@@ -223,7 +222,7 @@ export default {
   'À payer à la livraison': 'المبلغ عند الاستلام',
   'Envoyer aussi sur WhatsApp': 'أرسليه أيضا عبر واتساب',
 
-  /* ---------- Contact ---------- */
+  /* Contact */
   'Contactez Rzm Beauty sur WhatsApp, Instagram ou par téléphone.': 'تواصلي مع Rzm Beauty عبر واتساب أو إنستغرام أو الهاتف.',
   'Réponse rapide, conseil personnalisé': 'رد سريع ونصيحة مخصصة',
   'Nouveautés et avant/après': 'الجديد ونتائج قبل/بعد',
@@ -231,7 +230,7 @@ export default {
   'E-mail': 'البريد الإلكتروني',
   'Pour les demandes professionnelles': 'للطلبات المهنية',
   'Actualités et nouveautés': 'آخر الأخبار والجديد',
-  'Parlons de votre peau': 'لنتحدث عن بشرتك',
+  'Contactez-nous': 'تواصلي معنا',
   'Une question sur un soin, une commande ou une routine ? Écrivez-nous, nous répondons du samedi au jeudi.': 'سؤال حول منتج أو طلب أو روتين عناية؟ راسلينا، نرد من السبت إلى الخميس.',
   'Envoyer un message': 'أرسلي رسالة',
   'Votre prénom': 'اسمك',
@@ -247,7 +246,7 @@ export default {
   'Samedi au jeudi, 9 h à 19 h': 'من السبت إلى الخميس، من 9 صباحا إلى 7 مساء',
   'Alger, Algérie': 'الجزائر العاصمة، الجزائر',
 
-  /* ---------- Livraison ---------- */
+  /* Livraison */
   'Tarifs de livraison Rzm Beauty pour les 69 wilayas, paiement à la livraison.': 'أسعار توصيل Rzm Beauty إلى 69 ولاية، الدفع عند الاستلام.',
   'Nous livrons les 69 wilayas. Vous payez en espèces à la réception, au livreur ou au bureau de livraison.': 'نوصل إلى 69 ولاية. تدفعين نقدا عند الاستلام، لعامل التوصيل أو في مكتب التوصيل.',
   'Rechercher votre wilaya ou son numéro': 'ابحثي عن ولايتك أو رقمها',
@@ -257,7 +256,7 @@ export default {
   'Indisponible': 'غير متوفر',
   'Aucune wilaya ne correspond.': 'لا توجد ولاية مطابقة.',
 
-  /* ---------- Conditions ---------- */
+  /* Conditions */
   'Conditions générales de vente': 'الشروط العامة للبيع',
   'Toute commande passée sur le site est confirmée par un appel téléphonique de notre équipe. Sans réponse après plusieurs tentatives, la commande peut être annulée.': 'يتم تأكيد كل طلب على الموقع بمكالمة هاتفية من فريقنا. إذا لم نتلق ردا بعد عدة محاولات، يمكن إلغاء الطلب.',
   'Prix et paiement': 'الأسعار والدفع',
@@ -270,12 +269,12 @@ export default {
   'Pour toute question :': 'لأي سؤال:',
   'ou': 'أو',
 
-  /* ---------- 404 ---------- */
+  /* 404 */
   'Page introuvable': 'الصفحة غير موجودة',
   'Cette page n’existe pas': 'هذه الصفحة غير موجودة',
-  'Le lien est peut-être ancien. Nos produits, eux, sont toujours là.': 'ربما الرابط قديم. أما منتجاتنا فهي دائما هنا.',
+  'Le lien est peut-être ancien. Tous nos produits sont dans la boutique.': 'ربما الرابط قديم. كل منتجاتنا موجودة في المتجر.',
 
-  /* ---------- Préoccupations ---------- */
+  /* Préoccupations */
   'Rougeurs': 'الاحمرار',
   'Imperfections': 'الشوائب',
   'Rides et fermeté': 'التجاعيد والشد',
@@ -283,7 +282,7 @@ export default {
   'Peau sensibilisée': 'البشرة الحساسة',
   'Hydratation': 'الترطيب',
 
-  /* ---------- FAQ ---------- */
+  /* FAQ */
   'Vos produits sont-ils originaux ?': 'هل منتجاتكم أصلية؟',
   'Oui. Chaque soin est importé de Corée et vendu dans son emballage d’origine, scellé. Nous ne vendons ni copie ni produit reconditionné.': 'نعم. كل منتج مستورد من كوريا ويباع في علبته الأصلية المغلقة. لا نبيع أي تقليد أو منتج معاد تغليفه.',
   'Comment se passe le paiement ?': 'كيف يتم الدفع؟',
@@ -293,21 +292,21 @@ export default {
   'Quel soin choisir pour ma peau ?': 'أي منتج أختار لبشرتي؟',
   'Écrivez-nous sur WhatsApp ou Instagram avec une photo et vos préoccupations : nous vous conseillons gratuitement avant toute commande.': 'راسلينا على واتساب أو إنستغرام مع صورة ووصف لمشكلتك: ننصحك مجانا قبل أي طلب.',
   'Et si mon colis arrive abîmé ?': 'وإذا وصل طردي متضررا؟',
-  'Vérifiez votre colis devant le livreur. Si un produit est endommagé, contactez-nous le jour même sur WhatsApp avec une photo : nous trouvons une solution ensemble.': 'تحققي من طردك أمام عامل التوصيل. إذا كان منتج متضررا، تواصلي معنا في نفس اليوم على واتساب مع صورة: نجد الحل معا.',
+  'Vérifiez votre colis devant le livreur. Si un produit est endommagé, envoyez-nous une photo sur WhatsApp le jour même et nous trouverons une solution.': 'تحققي من طردك أمام عامل التوصيل. إذا كان منتج متضررا، أرسلي لنا صورة على واتساب في نفس اليوم وسنجد حلا.',
 
-  /* ---------- Textes des 3 produits maison (les noms restent en français) ---------- */
+  /* Textes des 3 produits maison (les noms restent en français) */
   'Sérum apaisant anti-rougeurs': 'سيروم مهدئ ضد الاحمرار',
   'Tous types de peau, en particulier les peaux sujettes aux rougeurs et aux imperfections.': 'لكل أنواع البشرة، خاصة البشرة المعرضة للاحمرار والشوائب.',
-  '10 % d’acide azélaïque, la douceur de l’acide hyaluronique.': '10٪ حمض الأزيليك، مع نعومة حمض الهيالورونيك.',
-  'Un sérum léger qui associe 10 % d’acide azélaïque à trois formes d’acide hyaluronique. Il calme les rougeurs, affine l’aspect des pores et lisse le grain de peau, sans la dessécher. Sa texture fluide pénètre en quelques secondes et se superpose facilement au reste de la routine.': 'سيروم خفيف يجمع 10٪ من حمض الأزيليك مع ثلاثة أشكال من حمض الهيالورونيك. يهدئ الاحمرار، يقلل مظهر المسام وينعّم ملمس البشرة دون أن يجففها. قوامه السائل يتغلغل في ثوانٍ ويتناسق بسهولة مع باقي الروتين.',
+  'Acide azélaïque à 10 % et acide hyaluronique.': 'حمض الأزيليك بنسبة 10٪ وحمض الهيالورونيك.',
+  'Un sérum léger avec 10 % d’acide azélaïque et trois formes d’acide hyaluronique. Il calme les rougeurs, affine l’aspect des pores et lisse la peau sans la dessécher. Très fluide, il pénètre en quelques secondes et s’utilise facilement avec le reste de la routine.': 'سيروم خفيف يحتوي على 10٪ من حمض الأزيليك وثلاثة أشكال من حمض الهيالورونيك. يهدئ الاحمرار، يقلل مظهر المسام وينعّم البشرة دون أن يجففها. قوامه السائل يمتص في ثوانٍ ويسهل استعماله مع باقي الروتين.',
   'Essence liftante anti-âge': 'إيسنس مشدود ومضاد للشيخوخة',
   'Tous types de peau.': 'لكل أنواع البشرة.',
-  'NAD+, peptides et niacinamide pour une peau qui se tient.': 'NAD+ والببتيدات والنياسيناميد لبشرة مشدودة.',
-  'L’essence anti-âge numéro 9 de numbuzin. Sa texture soyeuse et filante enveloppe la peau d’un voile élastique, chargé de NAD+, d’un complexe de peptides, de niacinamide et d’adénosine. La peau paraît plus ferme, plus lisse et plus lumineuse jour après jour. Cosmétique fonctionnel anti-rides validé en Corée.': 'إيسنس numbuzin رقم 9 المضاد للشيخوخة. قوامه الحريري المطاطي يغلف البشرة بطبقة مرنة غنية بـ NAD+ ومركب الببتيدات والنياسيناميد والأدينوزين. تبدو البشرة أكثر شدا ونعومة وإشراقا يوما بعد يوم. منتج وظيفي ضد التجاعيد معتمد في كوريا.',
+  'NAD+, peptides et niacinamide pour une peau plus ferme.': 'NAD+ والببتيدات والنياسيناميد لبشرة أكثر شدا.',
+  'L’essence anti-âge numéro 9 de numbuzin, à la texture soyeuse et filante. Elle contient du NAD+, un complexe de peptides, du niacinamide et de l’adénosine. Au fil des jours, la peau paraît plus ferme, plus lisse et plus lumineuse. En Corée, elle est validée comme cosmétique fonctionnel anti-rides.': 'إيسنس numbuzin رقم 9 المضاد للشيخوخة، بقوام حريري مطاطي. يحتوي على NAD+ ومركب الببتيدات والنياسيناميد والأدينوزين. مع مرور الأيام تبدو البشرة أكثر شدا ونعومة وإشراقا. معتمد في كوريا كمنتج وظيفي ضد التجاعيد.',
   'Gel-crème réparateur apaisant': 'جل كريم مرمم ومهدئ',
   'Tous types de peau, y compris les peaux sensibles et à imperfections.': 'لكل أنواع البشرة، بما فيها البشرة الحساسة والمعرضة للشوائب.',
   '3 actifs anti-imperfections, 4 nourrissants, 5 apaisants.': '3 مكونات ضد الشوائب، 4 مغذية، 5 مهدئة.',
-  'Le gel-crème culte de Dr.Althea, pensé pour les peaux marquées et sensibilisées. Sa formule 3-4-5 réunit trois actifs anti-imperfections, quatre actifs nourrissants et cinq actifs apaisants. Il hydrate intensément, calme et renforce la barrière cutanée, avec une texture légère qui ne graisse pas. Testé non comédogène, sans parfum ni colorant artificiel.': 'الجل كريم الشهير من Dr.Althea، مصمم للبشرة ذات الآثار والبشرة الحساسة. تركيبته 3-4-5 تجمع ثلاثة مكونات ضد الشوائب وأربعة مغذية وخمسة مهدئة. يرطب بعمق ويهدئ ويقوي حاجز البشرة، بقوام خفيف غير دهني. مختبر لا يسد المسام، بدون عطر ولا ملونات صناعية.',
+  'Un gel-crème de Dr.Althea pour les peaux marquées et sensibilisées. Sa formule 3-4-5 réunit trois actifs anti-imperfections, quatre nourrissants et cinq apaisants. Il hydrate, calme et renforce la barrière cutanée, et sa texture légère ne graisse pas. Testé non comédogène, sans parfum ni colorant artificiel.': 'جل كريم من Dr.Althea للبشرة ذات الآثار والبشرة الحساسة. تركيبته 3-4-5 تجمع ثلاثة مكونات ضد الشوائب وأربعة مغذية وخمسة مهدئة. يرطب ويهدئ ويقوي حاجز البشرة، وقوامه الخفيف غير دهني. مختبر لا يسد المسام، بدون عطر ولا ملونات صناعية.',
   'Atténue visiblement les rougeurs et les zones irritées': 'يخفف الاحمرار والمناطق المتهيجة بشكل واضح',
   'Aide à réduire les imperfections et les marques qu’elles laissent': 'يساعد على تقليل الشوائب والآثار التي تتركها',
   'Resserre l’aspect des pores et lisse le grain de peau': 'يقلل مظهر المسام وينعّم ملمس البشرة',
@@ -317,16 +316,16 @@ export default {
   'Tapotez doucement jusqu’à absorption complète.': 'ربتي بلطف حتى يمتص تماما.',
   'Commencez une à deux fois par semaine, puis matin et soir selon la tolérance.': 'ابدئي مرة إلى مرتين في الأسبوع، ثم صباحا ومساء حسب تحمل بشرتك.',
   'Terminez par une crème hydratante, et une protection solaire le matin.': 'اختمي بكريم مرطب، وواقي شمس في الصباح.',
-  'Raffermit et redessine visiblement l’ovale du visage': 'يشد ويعيد رسم ملامح الوجه بشكل واضح',
+  'Raffermit l’ovale du visage': 'يشد ملامح الوجه',
   'Atténue l’apparence des rides et ridules': 'يخفف مظهر التجاعيد والخطوط الرفيعة',
   'Ravive l’éclat d’un teint terne': 'يعيد الإشراق للبشرة الباهتة',
   'Hydrate et rend la peau plus souple': 'يرطب ويجعل البشرة أكثر ليونة',
-  'Texture filante unique, absorbée sans film collant': 'قوام مطاطي فريد، يمتص دون أن يترك طبقة لزجة',
+  'Texture filante, absorbée sans film collant': 'قوام مطاطي يمتص دون أن يترك طبقة لزجة',
   'Après la lotion, prélevez deux à trois gouttes d’essence.': 'بعد اللوشن، خذي قطرتين إلى ثلاث من الإيسنس.',
   'Étalez dans le sens de la peau, du centre du visage vers l’extérieur.': 'وزعيه في اتجاه البشرة، من وسط الوجه نحو الخارج.',
   'Tapotez pour faire pénétrer. Matin et soir.': 'ربتي ليتغلغل. صباحا ومساء.',
-  'Scellez avec une crème pour prolonger l’effet.': 'اختمي بكريم لإطالة المفعول.',
-  'Hydrate intensément dès l’application': 'يرطب بعمق منذ أول استعمال',
+  'Terminez par une crème pour prolonger l’effet.': 'اختمي بكريم لإطالة المفعول.',
+  'Hydrate dès l’application': 'يرطب منذ أول استعمال',
   'Apaise les rougeurs et les sensations d’inconfort': 'يهدئ الاحمرار والإحساس بعدم الراحة',
   'Aide à réparer la peau après les imperfections': 'يساعد على ترميم البشرة بعد الشوائب',
   'Renforce la barrière cutanée grâce aux céramides': 'يقوي حاجز البشرة بفضل السيراميدات',
@@ -344,15 +343,15 @@ export default {
   'Centella asiatica': 'سنتيلا أسياتيكا',
   'Calme les sensations d’inconfort et soutient la réparation.': 'يهدئ الإحساس بعدم الراحة ويدعم الترميم.',
   'NAD+': 'NAD+',
-  'Coenzyme au cœur de l’énergie des cellules, associé au soin anti-âge.': 'إنزيم مساعد في قلب طاقة الخلايا، مرتبط بالعناية المضادة للشيخوخة.',
+  'Coenzyme qui participe à l’énergie des cellules, utilisée en soin anti-âge.': 'إنزيم مساعد يساهم في طاقة الخلايا، يستعمل في العناية المضادة للشيخوخة.',
   'Complexe de peptides': 'مركب الببتيدات',
   'Soutient la fermeté et l’élasticité de la peau.': 'يدعم شد البشرة ومرونتها.',
   'Niacinamide et adénosine': 'نياسيناميد وأدينوزين',
-  'Deux actifs reconnus contre les rides et le teint terne.': 'مكونان معروفان ضد التجاعيد والبشرة الباهتة.',
+  'Contre les rides et le teint terne.': 'ضد التجاعيد والبشرة الباهتة.',
   'Glutathion et resvératrol': 'جلوتاثيون وريسفيراترول',
-  'Antioxydants qui protègent l’éclat.': 'مضادات أكسدة تحمي نضارة البشرة.',
+  'Antioxydants, pour l’éclat du teint.': 'مضادات أكسدة لنضارة البشرة.',
   'Resvératrol, acide tannique, niacinamide': 'ريسفيراترول، حمض التانيك، نياسيناميد',
-  'Le trio anti-imperfections qui affine le grain de peau.': 'الثلاثي المضاد للشوائب الذي ينعّم ملمس البشرة.',
+  'Ciblent les imperfections et affinent le grain de peau.': 'تستهدف الشوائب وتنعّم ملمس البشرة.',
   'Céramide NP et bêta-glucane': 'سيراميد NP وبيتا غلوكان',
   'Nourrissent et renforcent la barrière cutanée.': 'يغذيان ويقويان حاجز البشرة.',
   'Acide hyaluronique et PDRN de riz': 'حمض الهيالورونيك وPDRN الأرز',
@@ -360,7 +359,7 @@ export default {
   'Centella, thé vert, arbre à thé': 'سنتيلا، شاي أخضر، شجرة الشاي',
   'Cinq extraits apaisants pour les peaux réactives.': 'خمسة مستخلصات مهدئة للبشرة سريعة التهيج.',
 
-  /* ---------- Catégories ---------- */
+  /* Catégories */
   'Teint': 'البشرة',
   'Fond de teint, BB & CC crème': 'كريم أساس، BB و CC كريم',
   'Anti-cernes & correcteur': 'كونسيلر ومصحح',

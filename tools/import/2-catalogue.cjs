@@ -62,7 +62,7 @@ function brandOf(title) {
 }
 const volOf = (t) => { const m = [...U(t).matchAll(/(\d+(?:[.,]\d+)?)\s?(ML|G|GR|MG|PADS|PATCHES|PCS|PIECES)\b/g)].pop(); return m ? `${m[1].replace(',', '.')} ${m[2].toLowerCase().replace('gr', 'g').replace('pieces', 'pièces')}` : ''; };
 
-// ---- catégories ----
+// catégories
 const COLL = {
   'gel-nettoyant': ['sv-nettoyants'], toner: ['sv-lotion'], essence: ['sv-lotion'], pads: ['sv-lotion'], serum: ['sv-serum'],
   'creme-hydratante': ['sv-creme-jour', 'besoin-hydratant'], 'contour-des-yeux': ['sv-contour-yeux'], exfoliants: ['sv-gommage'], 'mask-sheet': ['sv-masques'],
