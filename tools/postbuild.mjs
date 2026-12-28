@@ -5,7 +5,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { MINE } from '../src/base-data.js';
 
 const SITE = 'https://rzmshopping.com';
-const NAME = 'Rzm Beauty Makeup';
+const NAME = 'Razmine';
 const PHONE = '+213770663505';
 const TODAY = new Date().toISOString().slice(0, 10);
 const html = readFileSync('dist/index.html', 'utf8');
@@ -23,7 +23,7 @@ walk(tree, []);
 const catLabel = (slug) => flat.find((c) => c.slug === slug)?.label;
 
 const ORG = {
-  '@context': 'https://schema.org', '@type': 'OnlineStore', '@id': `${SITE}/#store`, name: NAME, alternateName: 'Rzm Beauty',
+  '@context': 'https://schema.org', '@type': 'OnlineStore', '@id': `${SITE}/#store`, name: NAME, alternateName: ['Rzm Beauty', 'Rzm Shopping'],
   url: `${SITE}/`, logo: `${SITE}/img/logo.png`, image: `${SITE}/img/logo.png`, telephone: PHONE,
   address: { '@type': 'PostalAddress', addressLocality: 'Alger', addressCountry: 'DZ' }, areaServed: { '@type': 'Country', name: 'Algérie' },
   currenciesAccepted: 'DZD', paymentAccepted: 'Paiement à la livraison',
@@ -31,7 +31,7 @@ const ORG = {
 };
 
 /** Écrit une page : balises de tête + contenu lisible sans JavaScript (remplacé par l'appli au chargement). */
-function page(route, { title, desc, image = `${SITE}/img/logo.png`, type = 'website', ld = [], body = '', noindex = false, canonical = true }) {
+function page(route, { title, desc, image = `${SITE}/img/partage.png`, type = 'website', ld = [], body = '', noindex = false, canonical = true }) {
   const url = route ? `${SITE}/${route}` : `${SITE}/`;
   let out = html
     .replace(/<title>[^<]*<\/title>/, `<title>${esc(title)}</title>`)
@@ -83,7 +83,7 @@ for (const p of products) {
   if (p.file && existsSync(`dist/catalog/${p.file}.json`)) {
     try { text = (JSON.parse(readFileSync(`dist/catalog/${p.file}.json`, 'utf8')).d || []).filter((l) => !/^[-•]/.test(l)).slice(1, 3).join(' '); } catch { /* fiche sans texte */ }
   }
-  const title = `${cut(`${full}${p.vol ? ` ${p.vol}` : ''}`, 55)} | Rzm Beauty`;
+  const title = `${cut(`${full}${p.vol ? ` ${p.vol}` : ''}`, 55)} | Razmine`;
   const desc = cut(`${full}${p.vol ? ` (${p.vol})` : ''} à ${fmt(p.price)} : ${p.short ? `${p.short.toLowerCase()}, ` : ''}produit original${cat ? ` · ${cat}` : ''}. Paiement à la livraison dans les 69 wilayas d’Algérie.`, 158);
   const ld = [
     {
@@ -105,18 +105,18 @@ for (const p of products) {
 const nav = `<nav><a href="/boutique">Boutique</a> · <a href="/marques">Marques</a> · <a href="/livraison">Livraison</a> · <a href="/contact">Contact</a></nav>`;
 const catLinks = tree.map((c) => `<li><a href="/boutique?cat=${c.slug}">${esc(c.label)}</a></li>`).join('');
 const wrap = (h1, p, extra = '') => `<main style="max-width:760px;margin:0 auto;padding:24px 16px;font-family:sans-serif">${nav}<h1>${esc(h1)}</h1><p>${esc(p)}</p>${extra}</main>`;
-const HOME_DESC = 'Rzm Beauty Makeup : soins coréens, dermocosmétique, maquillage et parfums 100 % originaux en Algérie. Paiement à la livraison dans les 69 wilayas.';
+const HOME_DESC = 'Razmine, anciennement Rzm Beauty : soins coréens, dermocosmétique, maquillage et parfums 100 % originaux en Algérie. Paiement à la livraison dans les 69 wilayas.';
 page('', {
   title: `${NAME} | Cosmétiques originaux en Algérie`, desc: HOME_DESC,
   ld: [ORG, { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#site`, url: `${SITE}/`, name: NAME, inLanguage: ['fr', 'ar'], publisher: { '@id': `${SITE}/#store` } }],
   body: wrap(`${NAME} : cosmétiques originaux en Algérie`, HOME_DESC, `<ul>${catLinks}</ul>`),
 });
 const pages = [
-  ['boutique', 'Boutique', 'Tous les produits Rzm Beauty : soins coréens, dermocosmétique, maquillage, cheveux, corps et parfums. Originaux, livrés dans les 69 wilayas.', `<ul>${catLinks}</ul>`],
-  ['marques', 'Nos marques', 'Toutes les marques Rzm Beauty de A à Z : Anua, COSRX, Beauty of Joseon, La Roche-Posay, The Ordinary et bien d’autres, 100 % originales.', ''],
-  ['contact', 'Contact', 'Contactez Rzm Beauty sur WhatsApp, Instagram ou par téléphone : conseil gratuit et réponse rapide, du samedi au jeudi.', ''],
-  ['livraison', 'Livraison et tarifs', 'Tarifs et délais de livraison Rzm Beauty pour les 69 wilayas d’Algérie, à domicile ou au bureau. Paiement à la livraison.', ''],
-  ['conditions', 'Conditions de vente', 'Conditions générales de vente de Rzm Beauty Makeup : commande, livraison, paiement à la livraison, retours.', ''],
+  ['boutique', 'Boutique', 'Tous les produits Razmine : soins coréens, dermocosmétique, maquillage, cheveux, corps et parfums. Originaux, livrés dans les 69 wilayas.', `<ul>${catLinks}</ul>`],
+  ['marques', 'Nos marques', 'Toutes les marques Razmine de A à Z : Anua, COSRX, Beauty of Joseon, La Roche-Posay, The Ordinary et bien d’autres, 100 % originales.', ''],
+  ['contact', 'Contact', 'Contactez Razmine sur WhatsApp, Instagram ou par téléphone : conseil gratuit et réponse rapide, du samedi au jeudi.', ''],
+  ['livraison', 'Livraison et tarifs', 'Tarifs et délais de livraison Razmine pour les 69 wilayas d’Algérie, à domicile ou au bureau. Paiement à la livraison.', ''],
+  ['conditions', 'Conditions de vente', 'Conditions générales de vente de Razmine : commande, livraison, paiement à la livraison, retours.', ''],
 ];
 for (const [route, h1, desc, extra] of pages) {
   // la boutique sert aussi les pages catégorie et marque (?cat=, ?marque=) : l’appli pose l’adresse canonique
