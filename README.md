@@ -1,4 +1,4 @@
-# Rzm Beauty Makeup
+# Razmine
 
 Boutique de cosmétiques en ligne (https://rzmshopping.com) et son panel de gestion (`/admin/`).
 React et Vite, hébergé sur GitHub Pages, avec Firebase pour les données.
