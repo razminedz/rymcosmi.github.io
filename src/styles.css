@@ -9,16 +9,17 @@
 :root {
   color-scheme: light;
   --paper: #ffffff;
-  --paper-2: #fdf1f4;
+  --paper-2: #F6F8F5;
   --white: #ffffff;
-  --ink: #111111;
-  --ink-2: #3f3f3f;
-  --ink-3: #6e6e6e;
-  --line: #ececec;
-  --line-2: #dcdcdc;
-  --rose: #d93a6a;
-  --rose-deep: #b42652;
-  --rose-soft: #ffe2eb;
+  --ink: #0B2A1E;
+  --ink-2: #34493f;
+  --ink-3: #5f7168;
+  --line: #e8ece7;
+  --line-2: #d5ddd3;
+  --green: #0E5A3C; --green-dark: #0B4730;
+  --rose: #C81468;
+  --rose-deep: #C81468;
+  --rose-soft: #F1F6EE;
   --gold: #94651c;
   --bad: #c62828;
   --mint-bg: #dbf5e5; --mint-ink: #1c6a41; --mint: #2fae67;
@@ -653,19 +654,19 @@ body { font-size: 15.5px; }
 .h1, .h2, .hero__title, .buy__name, .concern__title, .card__name, .step__txt strong, .menu__nav a, .empty h3,
 .co-step legend, .contact__form h2, .prose h2, .arch__tag strong, .buy__hook, .step__n { font-family: var(--sans); }
 .h1 { font-weight: 700; text-transform: uppercase; letter-spacing: -0.03em; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.08; }
-.h2 { font-weight: 700; text-transform: uppercase; letter-spacing: -0.032em; font-size: clamp(20px, 2.1vw, 27px); line-height: 1.15; color: #080808; }
-.hero__title { font-weight: 700; text-transform: uppercase; letter-spacing: -0.04em; font-size: clamp(36px, 4.8vw, 66px); line-height: .98; color: #080808; }
+.h2 { font-weight: 700; text-transform: uppercase; letter-spacing: -0.032em; font-size: clamp(20px, 2.1vw, 27px); line-height: 1.15; color: var(--ink); }
+.hero__title { font-weight: 700; text-transform: uppercase; letter-spacing: -0.04em; font-size: clamp(36px, 4.8vw, 66px); line-height: .98; color: var(--ink); }
 .hero__title em { font-style: normal; font-weight: 700; color: var(--rose); }
 .hero__lead { font-size: clamp(15.5px, 1.25vw, 17.5px); }
 .section__lead, .page__head p { font-size: 15.5px; }
-.buy__brand { font-size: 12px; letter-spacing: .08em; color: #080808; }
+.buy__brand { font-size: 12px; letter-spacing: .08em; color: var(--ink); }
 .buy__name { font-weight: 700; font-size: clamp(22px, 2.3vw, 30px); letter-spacing: -0.025em; line-height: 1.18; }
 .buy__short { font-size: 15px; }
 .buy__price strong { font-size: 26px; }
 .buy__hook { font-style: normal; font-weight: 400; font-size: 15.5px; color: var(--ink-2); }
 .stock { gap: 6px; }
 .stock .icon { color: var(--mint); }
-.card__brand { font-size: 11px; letter-spacing: .06em; color: #080808; }
+.card__brand { font-size: 11px; letter-spacing: .06em; color: var(--ink); }
 .card__name { font-weight: 400; font-size: 14.5px; line-height: 1.4; margin-top: 4px; }
 .card__short { font-size: 13.5px; margin-top: 4px; }
 .card__buy { flex-direction: column; align-items: stretch; gap: 12px; padding-top: 14px; }
@@ -715,7 +716,7 @@ body { font-size: 15.5px; }
 .chips { gap: 4px 22px; }
 .chip { padding: 8px 0; border-radius: 0; background: none; box-shadow: none; border-bottom: 2px solid transparent; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
 .chip:hover { box-shadow: none; border-bottom-color: var(--line-2); }
-.chip.is-on { background: none; color: #080808; border-bottom-color: #080808; }
+.chip.is-on { background: none; color: var(--ink); border-bottom-color: var(--ink); }
 
 /* Bande des marques : vrais logos, sous le hero */
 .brands { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0; display: grid; gap: 14px; }
@@ -791,7 +792,7 @@ body { font-size: 15.5px; }
 .menu__children { padding: 0 0 14px; }
 .menu__sub, .menu__row.menu__sub > a { display: flex; align-items: center; min-height: 48px; font-size: 15.5px; font-weight: 500; text-transform: uppercase; letter-spacing: .02em; color: #14110e; }
 .menu__children--line { margin: 2px 0 8px 2px; padding: 2px 0 2px 26px; border-left: 1px solid var(--line); }
-.menu__leaf { display: flex; align-items: center; min-height: 44px; font-size: 15px; text-transform: uppercase; letter-spacing: .02em; color: #111111; }
+.menu__leaf { display: flex; align-items: center; min-height: 44px; font-size: 15px; text-transform: uppercase; letter-spacing: .02em; color: var(--ink); }
 .menu__nav a:hover { color: var(--rose-deep); }
 .crumbs__part { display: inline-flex; align-items: center; gap: inherit; }
 .empty p { color: var(--ink-2); margin: 6px 0 14px; }
@@ -801,7 +802,7 @@ body { font-size: 15.5px; }
 .needs--cats { grid-template-columns: repeat(4, 1fr); }
 .needs--cats a { grid-template-columns: 1fr auto; }
 @media (max-width: 760px) { .needs--cats { grid-template-columns: 1fr 1fr; } .needs--cats a { grid-template-columns: 1fr auto; } }
-.menu__nav .menu__row.menu__leaf > a { font-weight: 500; font-size: 15px; text-transform: uppercase; letter-spacing: .02em; color: #111111; min-height: 44px; display: flex; align-items: center; }
+.menu__nav .menu__row.menu__leaf > a { font-weight: 500; font-size: 15px; text-transform: uppercase; letter-spacing: .02em; color: var(--ink); min-height: 44px; display: flex; align-items: center; }
 .menu__children--line .menu__children--line { padding-left: 18px; }
 .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
 
@@ -930,7 +931,7 @@ body { overflow-x: clip; }
 .footer__col .icon, .footer__social a { color: #fff; }
 
 /* Barre de navigation en verre liquide : téléphone et tablette */
-nav.lg-tabbar.lg-tabbar { --lg-ink: #111111; --lg-tint: #111111; --font: var(--sans); font-family: var(--sans); }
+nav.lg-tabbar.lg-tabbar { --lg-ink: var(--ink); --lg-tint: var(--ink); --font: var(--sans); font-family: var(--sans); }
 @media (min-width: 1101px) { .lg-tabbar { display: none !important; } }
 @media (max-width: 1100px) {
   body.has-glassbar .footer__bottom { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
@@ -1006,7 +1007,7 @@ nav.lg-tabbar.lg-tabbar { --lg-ink: #111111; --lg-tint: #111111; --font: var(--s
 .lang { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border-radius: 999px; background: #f1f1f1; box-shadow: inset 0 0 0 1px var(--line); }
 .lang button { height: 32px; padding: 0 12px; border-radius: 999px; font-size: 13px; font-weight: 700; color: #6e6e6e; transition: background .2s, color .2s; }
 .lang button[lang="ar"] { font-family: 'Cairo', var(--sans); font-size: 13.5px; }
-.lang button.is-on { background: #111111; color: #fff; }
+.lang button.is-on { background: var(--ink); color: #fff; }
 .lang--header { margin-inline-end: 6px; }
 .lang--menu { display: flex; margin: 14px 24px 4px; }
 .lang--menu button { flex: 1; height: 40px; font-size: 14.5px; }
@@ -1119,7 +1120,7 @@ html[lang="ar"] .brand-hero__name { font-family: var(--sans) !important; }
 .hslider__nav .icon { transform: none !important; }
 .hslider__dots { position: absolute; left: 50%; bottom: 14px; z-index: 3; transform: translateX(-50%); display: flex; gap: 8px; padding: 6px 10px; border-radius: 999px; background: rgba(255, 255, 255, .55); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
 .hslider__dots button { width: 8px; height: 8px; border-radius: 999px; background: rgba(0, 0, 0, .28); transition: width .35s var(--ease), background .35s; }
-.hslider__dots button.is-on { width: 24px; background: #111; }
+.hslider__dots button.is-on { width: 24px; background: var(--green); }
 /* le bouton reste à sa place sur la photo, même en arabe */
 [dir="rtl"] .hslider__cta .icon--dir { transform: scaleX(-1); }
 @media (prefers-reduced-motion: reduce) { .hslider__track { transition: none; } }
@@ -1214,6 +1215,43 @@ body.search-open .wa-float { opacity: 0; pointer-events: none; }
 .catcard__p--0 { width: 74%; left: 13%; bottom: 4%; }
 .catcard__p--1 { width: 58%; left: -9%; bottom: 15%; }
 .catcard__p--2 { width: 58%; right: -9%; bottom: 15%; }
-/* bande noire : la ligne « livraison offerte » tient sur un téléphone */
+/* bande du haut : la ligne « livraison offerte » tient sur un téléphone */
 @media (max-width: 420px) { .announce__one span { font-size: 12px; letter-spacing: -.01em; gap: 6px; } }
 @media (max-width: 370px) { .announce__one span { font-size: 11px; letter-spacing: -.015em; } }
+
+/* Charte Razmine, version blanche : fond blanc, vert = ce qui se clique, fuchsia = petite touche */
+.announce { background: #fff; border-bottom: 1px solid var(--line); }
+.announce, .announce span { color: var(--ink) !important; }
+.announce .icon { color: var(--green) !important; }
+.lang { background: var(--paper-2); }
+.lang button.is-on { background: var(--green); color: #fff; }
+.promises .promises__icon, .promises li:nth-child(n) .promises__icon, .co-step legend span, .channels__icon, .empty__icon, .howto li::before { color: var(--green); }
+.promises .icon { color: var(--green) !important; }
+
+.glass-btn .glass-surface--css::before, .glass-btn .glass-surface--css::after { display: none; }
+.glass-btn .glass-surface { background: transparent !important; box-shadow: none !important; }
+.glass-btn--rose { background: var(--green); box-shadow: none; }
+.glass-btn--rose .glass-btn__label { text-shadow: none; }
+.glass-btn--light, .hslider__cta .glass-btn--light, .banner__cta .glass-btn--light { background: #fff; color: var(--green); box-shadow: 0 0 0 1.5px var(--green); }
+.sticky-buy__btn { background: var(--green); }
+.card .add-btn { background: #fff; color: var(--green); box-shadow: inset 0 0 0 1.5px var(--green); }
+@media (hover: hover) {
+  .glass-btn--rose:hover, .sticky-buy__btn:hover { background: var(--green-dark); box-shadow: none; }
+  .card .add-btn:hover, .glass-btn--light:hover { background: var(--green); color: #fff; }
+}
+.card__best { background: #fff; color: var(--rose); box-shadow: inset 0 0 0 1.5px var(--rose); }
+.catcard__media:not(.catcard__media--photo) { background: var(--paper-2); }
+.catcard__stage { background: #fff; box-shadow: none; }
+.lg-pill { background: #EDF2EB !important; }
+.gallery__thumbs button.is-on { outline-color: var(--green); }
+.wa-link { background: #fff; color: var(--green); box-shadow: inset 0 0 0 1.5px var(--line-2); }
+.toast { background: var(--green); }
+
+.footer { background: #fff; color: var(--ink-2); border-top: 1px solid var(--line-2); }
+.footer__logo { width: 96px; }
+.footer__brand p, .footer__col a, .footer__col span, .footer__bottom, .footer__bottom span { color: var(--ink-2); }
+.footer__col h4 { color: var(--ink); }
+.footer__col a:hover { color: var(--green); }
+.footer__col .icon, .footer__social a, .footer__social a:hover { color: var(--green); }
+.footer__bottom { border-top-color: var(--line); }
+.footer ::selection { background: var(--rose-soft); color: var(--ink); }

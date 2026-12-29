@@ -16,6 +16,7 @@ export const SHOP = {
   email: 'contact@rzmbeauty.dz',
   instagram: 'rzm_shopping',
   instagramUrl: 'https://www.instagram.com/rzm_shopping',
+  tiktokUrl: 'https://www.tiktok.com/@razmine.beaute',
   facebookUrl: 'https://www.facebook.com/share/1AHB1txVt5/',
   city: 'Alger, Algérie',
   hours: 'Samedi au jeudi, 9 h à 19 h'
