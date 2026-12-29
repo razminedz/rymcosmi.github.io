@@ -468,11 +468,12 @@ export function Footer() {
     <footer className="footer">
       <div className="footer__top">
         <div className="footer__brand">
-          <Link to="/" aria-label={t('Accueil')}><Logo gold className="footer__logo" /></Link>
+          <Link to="/" aria-label={t('Accueil')}><Logo className="footer__logo" /></Link>
           <p>{t('Soins coréens, dermocosmétique et maquillage originaux, livrés partout en Algérie.')}</p>
           <div className="footer__social">
             <a href={SHOP.instagramUrl} target="_blank" rel="noreferrer" aria-label="Instagram"><Icon name="instagram" size={20} /></a>
             <a href={SHOP.facebookUrl} target="_blank" rel="noreferrer" aria-label="Facebook"><Icon name="facebook" size={20} /></a>
+            <a href={SHOP.tiktokUrl} target="_blank" rel="noreferrer" aria-label="TikTok"><Icon name="tiktok" size={20} /></a>
             <a href={waLink()} target="_blank" rel="noreferrer" aria-label="WhatsApp"><Icon name="whatsapp" size={20} /></a>
           </div>
         </div>
