@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 const page = (p) => fileURLToPath(new URL(p, import.meta.url));
 
-// Site publié sur GitHub Pages avec le domaine rzmshopping.com (à la racine)
+// Site publié sur GitHub Pages avec le domaine razmine.com (à la racine)
 const BASE = process.env.SITE_BASE || '/';
 const OLD_BROWSERS = ['chrome80', 'safari13', 'firefox78', 'edge88'];
 
