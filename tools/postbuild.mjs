@@ -4,7 +4,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { MINE } from '../src/base-data.js';
 
-const SITE = 'https://rzmshopping.com';
+const SITE = 'https://razmine.com';
 const NAME = 'Razmine';
 const PHONE = '+213770663505';
 const TODAY = new Date().toISOString().slice(0, 10);
