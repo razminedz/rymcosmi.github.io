@@ -26,7 +26,7 @@ function useTitle(title, description) {
     const keep = ['cat', 'marque'].filter((k) => q.get(k)).map((k) => `${k}=${encodeURIComponent(q.get(k))}`).join('&');
     let link = document.querySelector('link[rel="canonical"]');
     if (!link) { link = document.createElement('link'); link.rel = 'canonical'; document.head.appendChild(link); }
-    link.href = `https://rzmshopping.com${location.pathname}${keep ? `?${keep}` : ''}`;
+    link.href = `https://razmine.com${location.pathname}${keep ? `?${keep}` : ''}`;
   }, [title, description, lang]);
 }
 
